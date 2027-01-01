@@ -3,9 +3,13 @@ title: "In Silico Myelin Repair & Synthetic Neural Insulation"
 message: "If you use these simulations, scripts, or hypotheses in your research, please cite this repository."
 type: software
 authors:
-  - alias: "karim-jpg"
+  - family-names: "Hamdani"
+    given-names: "Abdelkarim"
+    alias: "karim-jpg"
+    affiliation: "Independent Researcher, MD (General Practitioner), Morocco"
 url: "https://github.com/karim-jpg/myelin-repair-insilico"
 repository-code: "https://github.com/karim-jpg/myelin-repair-insilico"
+doi: "10.5281/zenodo.25868023"
 date-released: "2027-01-01"
 version: "1.0.0"
 license: MIT
