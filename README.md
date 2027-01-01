@@ -1,7 +1,8 @@
 # In Silico Myelin Repair & Synthetic Neural Insulation
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25868023.svg)](https://doi.org/10.5281/zenodo.25868023)
-**Author:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco)
+**Authors:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118)  
+**Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) — *conceptual ideation & brainstorming*
 
 > Reproducible computational screening across **biophysics (implicit cable theory)**, **single-cell transcriptomics (`CellGemma-E4B` / Gemma 4 on real human MS snRNA-seq `GSE118257`)**, and **CNS chemistry/ADMET (`TxGemma-2B-Predict` + RDKit)** for demyelinating diseases including **Multiple Sclerosis (MS)** and **Guillain-Barré Syndrome (GBS)**.
 
