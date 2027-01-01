@@ -6,6 +6,7 @@ authors:
   - family-names: "Hamdani"
     given-names: "Abdelkarim"
     alias: "karim-jpg"
+    orcid: "https://orcid.org/0009-0007-5552-4118"
     affiliation: "Independent Researcher, MD (General Practitioner), Morocco"
 url: "https://github.com/karim-jpg/myelin-repair-insilico"
 repository-code: "https://github.com/karim-jpg/myelin-repair-insilico"
