@@ -1,6 +1,6 @@
 cff-version: 1.2.0
 title: "In Silico Myelin Repair & Synthetic Neural Insulation"
-message: "If you use these simulations, scripts, or hypotheses in your research, please cite this repository."
+message: "If you use these simulations, scripts, or hypotheses in your research, please cite this repository. Concept by the authors; AI tools (ChatGPT, Claude, Gemini) assisted with design development, literature review, coding and critique. AI tools are not authors."
 type: software
 authors:
   - family-names: "Hamdani"
