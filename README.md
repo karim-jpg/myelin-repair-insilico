@@ -2,7 +2,7 @@
 
 [![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25868023.svg)](https://doi.org/10.5281/zenodo.25868023)
 **Authors:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118)  
-**Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) — *conceptual ideation & brainstorming*
+**Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021) — *conceptual ideation & brainstorming*
 
 > Exploratory, reproducible computational pipeline combining **biophysics (implicit Hines double-cable theory)**, **donor-level single-cell transcriptomics ([`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) on human MS snRNA-seq `GSE118257`)**, and **CNS chemistry/ADMET ([`google/txgemma-2b-predict`](https://huggingface.co/google/txgemma-2b-predict) + RDKit)** for demyelinating diseases including **Multiple Sclerosis (MS)** and **Guillain-Barré Syndrome (GBS)**.
 
