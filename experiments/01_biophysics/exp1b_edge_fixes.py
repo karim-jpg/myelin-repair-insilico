@@ -5,7 +5,7 @@ is a hard phase transition below which even an 800 nm synthetic tape fails.
 
 Compares 4 strategies across the exact same (thickness, seal_factor) grid:
   1. Unmodified synthetic NanoWrap (baseline from Exp 1)
-  2. + Edge-sealing "NodeLock" collar (reduces paranodal leak by 10x)
+  2. + Edge-sealing "NodeLock" collar (eff_seal = seal + 0.35 * (1 - seal))
   3. + Local 4-AP / Kv1-blocker bridge (blocks exposed internodal Kv1 by 85%)
   4. + Combined NodeLock collar + local 4-AP bridge
 

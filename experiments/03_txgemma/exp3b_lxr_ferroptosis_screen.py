@@ -10,7 +10,6 @@ Compounds screened (12):
   - Bexarotene (RXR agonist — real human MS remyelination trial benchmark!)
   - Ferrostatin-1 (classic lipid-peroxidation / ferroptosis brake)
   - Liproxstatin-1 (potent spiroquinoxalinamine ferroptosis brake)
-  - UAMC-3203 (next-gen soluble ferrostatin analog)
   - Edaravone (approved CNS radical scavenger / lipid-peroxidation brake)
   - Dalfampridine (4-AP, Exp 1b + Exp 3 anchor)
   - Dimemorfan (Exp 2 + Exp 3 anchor)
