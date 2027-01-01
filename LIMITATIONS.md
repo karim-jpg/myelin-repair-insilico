@@ -1,66 +1,91 @@
-# Limitations, Methodological Caveats, and Audit Notes (v1.1.0)
+# Limitations, Methodological Caveats, and Audit Notes (v1.2.0)
 
-This document transparently lists the known methodological, biological, and translational limitations of the *in silico* experiments in this repository, including issues surfaced during independent peer-style review.
+This document transparently lists the methodological, biological, and translational limitations of the *in silico* experiments in this repository, addressing independent peer-style review.
 
 ---
 
-## 1. Transcriptomics (`Exp 2–2d`, `CellGemma-E4B` on `GSE118257`)
+## 1. Transcriptomics (`Exp 2–2e`, `CellGemma-E4B` on `GSE118257`)
 
-- **Pseudoreplication (major statistical caveat):**  
-  `GSE118257` (Jäkel et al., *Nature* 2019) contains tissue from **4 progressive MS donors** and **5 non-neurological control donors**. In `Exp 2c` and `Exp 2d`, individual nuclei (`n = 8` microglia, `n = 6` or `8` OPCs) were queried separately to measure **prompt-to-prompt / nucleus-to-nucleus variance**, **not** independent biological donors. Nuclei from the same donor are correlated; reported `mean ± SEM` and `% positive` values must **not** be interpreted as donor-level inferential statistics or p-values. A planned next step (`v2.0.0`) is donor-level pseudobulk aggregation (`n = 4` MS donors).
+- **Pseudoreplication in `Exp 2c` and `Exp 2d` (fixed in `Exp 2e`):**  
+  `GSE118257` (Jäkel et al., *Nature* 2019; DOI: [`10.1038/s41586-019-0903-2`](https://doi.org/10.1038/s41586-019-0903-2)) contains tissue from **4 progressive MS donors** (`MS121`, `MS122`, `MS176`, `MS242`) and **5 non-neurological control donors** (`CO14`, `CO25`, `CO28`, `CO39`, `SD48/16`). In `Exp 2c` and `Exp 2d`, individual nuclei (`n = 8` microglia, `n = 6` or `8` OPCs) were queried separately: **`±` values in `Exp 2c/2d` reflect nucleus-to-nucleus and prompt variation, NOT confidence intervals across independent donors**.  
+  `Exp 2e` (`experiments/02_cellgemma/exp2e_donor_level.py`, queued on Kaggle GPU) fixes this by aggregating CP10K-normalized donor-level pseudobulk profiles (`n = 4` MS donors for microglia; `n = 3` MS donors for OPCs passing `MIN_CELLS_PER_DONOR = 10`, with `MS242` skipped due to 6 OPC/COP nuclei), adding `Vehicle (0.1% DMSO)` + `Sucrose` decoys, `IFNG` negative control, `GW3965`/`Clemastine` positive controls, and a 500-draw random panel-permutation null. Note that with `n = 3–4` donors, statistical power is inherently low and `t`-based 95% CIs are wide by design.
 - **Zero-shot prediction without ground-truth benchmarking:**  
-  `CellGemma-E4B` (`google/cellgemma-e4b`) generates ranked differential gene expression tokens (`+GENE` / `-GENE`) from free-text perturbation descriptions. No wet-lab positive-control drug dataset was run to calibrate whether model ranks correlate with actual physical remyelination or phagocytosis in MS microglia/OPCs. The `IFNG` negative control was separated cleanly in `Exp 2c` (`-0.184`) and `Exp 2d` (`-0.352`), which checks basic directionality for a well-known cytokine, but does **not** validate zero-shot small-molecule rankings.
-- **Arbitrary composite score weights:**  
-  Headlines like `"+166%"` compare a **user-defined weighted linear combination** of rank-weighted gene-panel scores, **not** a measured biological effect size:
-  - Microglia (`Exp 2d`): `Composite = debris_clearance + 0.4 * anti_ferroptosis - 1.2 * pro_inflam`
-  - OPCs (`Exp 2c/2d`): `Composite = myelination - 1.2 * pyroptosis_inflam - 0.3 * ox_stress`
-  - Per-gene contribution: `±1 / log2(rank + 2)` for upregulated (`+`) or downregulated (`-`) hits in each curated gene panel.
-  Changing panel membership or weights changes the relative percentage difference. Lead interpretations should rely on the **raw per-panel components and rank order**, not percentage ratios.
+  `CellGemma-E4B` (`google/cellgemma-e4b`) generates ranked differential gene expression tokens (`+GENE` / `-GENE`) from free-text perturbation descriptions. Without wet-lab positive-control calibration across the specific cell types and doses, model ranks should not be treated as measured biological effect sizes.
+- **Custom composite score weights:**  
+  Relative percentages such as `"+166%"` (`LXR-623 + Liproxstatin-1` vs `LXR-623` alone in `Exp 2d`) compare a **user-defined weighted linear combination**, **not** a measured biological effect:
+  - Microglia (`Exp 2d`, `2e`): `Composite = debris_clearance + 0.4 * anti_ferroptosis - 1.2 * pro_inflam`
+  - OPCs (`Exp 2c`, `2d`, `2e`): `Composite = myelination - 1.2 * pyroptosis_inflam - 0.3 * ox_stress`
+  - Per-gene contribution: `±1 / log2(rank + 2)` for upregulated (`+`) or downregulated (`-`) hits in each curated panel.
+- **Exact `pyroptosis_inflam` panel values in `Exp 2d` OPCs (nucleus-level pseudoreplicates, `n = 6`):**  
+  - `Edaravone`: `pyroptosis_inflam = +0.0294` (variation `±0.0294`), `ox_stress = +0.0556`, `composite = -0.0519`  
+  - `Liproxstatin-1`: `pyroptosis_inflam = +0.0282` (variation `±0.0282`), `ox_stress = +0.0401`, `composite = -0.0459`  
+  - `IFNG` (negative control): `pyroptosis_inflam = +0.2934` (variation `±0.1964`), `ox_stress = -0.0018`, `composite = -0.3516`
 - **Baseline & naming sensitivity:**  
-  `Dimemorfan` flipped from rank #1 on a synthetic ~125-gene OPC prompt (`Exp 2`) to rank #9 on real `GSE118257` pseudobulk OPCs (`Exp 2b`), highlighting strong prompt/baseline sensitivity. R-exported mitochondrial dots (`MT.CO2` → `MT-CO2`) were normalized starting in `Exp 2c`.
+  `Dimemorfan` flipped from #1 on a synthetic ~125-gene OPC prompt (`Exp 2`) to #9 on real `GSE118257` pseudobulk OPCs (`Exp 2b`). R-exported mitochondrial dots (`MT.CO2` → `MT-CO2`) were normalized starting in `Exp 2c`.
 
 ---
 
-## 2. Biophysics Cable-Theory Model (`Exp 1, 1b, 1c`)
+## 2. Biophysics Cable-Theory Model (`Exp 1, 1b, 1c, 1d`)
 
-- **Parameter-box dependence of “viable design space”:**  
-  Percentages such as `44.5% → 90.9%` (CNS) and `40.9% → 100.0%` (PNS/GBS) measure the **fraction of sampled grid points** inside a specific box (`thickness d ∈ [20, 40, 70, 100, 150, 200, 300, 400, 600, 800] nm`, `seal_factor ∈ [0.0, 0.1, …, 1.0]`, `εr = 2.5`) meeting the binary propagation threshold (`V_peak ≥ 0 mV` at post-lesion node 13). They are **not** real-world clinical efficacy rates.
-- **Parametrization of `NodeLock` collar at `initial seal = 0.0`:**  
-  In `exp1b_edge_fixes.py` and `exp1c_pns_gbs_sim.py`, the collar boost is implemented as:
-  `eff_seal = min(1.0, seal_factor + collar_boost * (1.0 - seal_factor))` with `collar_boost = 0.35`.  
-  Therefore, when **initial unassisted `seal_factor = 0.0`**, the **effective seal is `0.35`** (not zero). Starting from `seal_factor = 0.0`, this reduces the log-interpolated paranodal shunt conductance (`G_SEAL_LEAKY = 1.5e-4 mS` to `G_SEAL_HEALTHY = 1.0e-7 mS`) by ~`12.9×` (smaller multiplier as `seal_factor → 1.0`). The earlier wording “even `seal = 0.0` propagated” referred strictly to *initial unassisted* seal before applying the collar.
-- **Incremental benefit beyond `4-AP` alone:**  
-  `4-AP` alone already rescues conduction across substantial portions of the grid (`63.6%` CNS, `71.8%` PNS/GBS at `CV > 0`). The **incremental** simulated gain of adding `NodeLock` (`collar_boost = 0.35`) on top of `4-AP` is **`+27.3 pp` (CNS)** and **`+28.2 pp` (PNS/GBS)** for `CV > 0`, and **`+15.5 pp`** in both models at the stricter **`≥ 50% of healthy CV`** threshold.
+- **Parameter-box dependence:**  
+  Grid percentages measure the fraction of sampled points inside `thickness d ∈ [20, 40, 70, 100, 150, 200, 300, 400, 600, 800] nm`, `initial seal_factor ∈ [0.0, 0.1, …, 1.0]`, `εr = 2.5`. We lead with the **strict threshold `CV ≥ 50%` of healthy velocity** (`22.62 m/s` CNS; `39.18 m/s` PNS/GBS) and report `CV > 0` (any propagated spike `V_peak ≥ 0 mV` at post-lesion node 13) as secondary.
+- **Neither intervention alone dominates at `≥ 50%` healthy CV:**  
+  At the strict `≥ 50%` threshold, **`4-AP` alone outperformed the `NodeLock` collar alone** (`34.5%` vs `30.9%` CNS; `33.6%` vs `20.9%` PNS/GBS). The defensible finding is that **the two are complementary**, with combining both adding **`+15.5 pp` over `4-AP` alone** (`50.0%` CNS, `49.1%` PNS/GBS) at the reference parameters (`collar_boost = 0.35`, `kv_block_frac = 0.85`).
+- **Assumed collar strength & `initial seal = 0.0` parametrization:**  
+  `eff_seal = min(1.0, seal_factor + collar_boost * (1.0 - seal_factor))`. At `initial seal_factor = 0.0` with `collar_boost = 0.35`, **effective seal is `0.35`** (reducing log-interpolated paranodal shunt conductance `G_SEAL_LEAKY = 1.5e-4 mS` → `G_SEAL_HEALTHY = 1.0e-7 mS` by ~`12.9×`). `Exp 1d` (`experiments/01_biophysics/exp1d_sensitivity_sweep.py`, results in `results/exp1d_sensitivity.json`) swept `collar_boost ∈ {0.0, 0.1, 0.2, 0.35, 0.5}` × `kv_block_frac ∈ {0.0, 0.5, 0.7, 0.85}`, showing weak collars (`0.10`) add only `+1.0 pp` (CNS) / `+3.7 pp` (PNS) over `4-AP` alone at `0.85` block, whereas `0.35–0.50` add `+15.5 to +29.1 pp` (CNS) and `+15.5 to +23.7 pp` (PNS) at `≥ 50%` healthy CV.
+- **`4-AP` toxicity & local-delivery plausibility:**  
+  Systemic `4-aminopyridine` (`dalfampridine`) carries a well-documented **dose-dependent seizure risk**, which prevents pushing systemic plasma concentrations to achieve ~85% `Kv1` blockade everywhere. Any `85%` internodal block scenario therefore assumes **sustained localized delivery** (e.g., hydrogel/cuff elution at a focal lesion or peripheral nerve conduit), **not** high-dose oral systemic therapy.
 - **Omitted biological realism:**  
-  This 1D implicit Hines model omits 3D ephaptic coupling, periaxonal space ion accumulation (`K+` buffering), axonal metabolic starvation (lactate/MCT1 transport), mechanical wrapping pressure, and active mislocalization of nodal/juxtaparanodal `Kv1` channels beyond a uniform exposure factor (`0.85 * (1 - eff_seal) * (1 - kv_block_frac)`).
+  This 1D implicit Hines model omits 3D ephaptic coupling, periaxonal `K+` accumulation, axonal metabolic starvation (lactate/MCT1 transport), mechanical wrapping pressure, and active `Kv1` mislocalization beyond `0.85 * (1 - eff_seal) * (1 - kv_block_frac)`.
 
 ---
 
 ## 3. Chemistry & ADMET Screening (`Exp 3, 3b`, `TxGemma-2B-Predict`)
 
-- **Compound count correction:**  
-  `Exp 3` (12 entries) and `Exp 3b` (12 entries) share 5 overlaps (`Dalfampridine (4-AP)`, `Dimemorfan`, `JNJ-54175446`, `Sob-AM2`, and `Linoleic acid` under two label strings), giving **19 unique compounds** total (not 24).
+- **Compound count:**  
+  `Exp 3` (12 entries) and `Exp 3b` (12 entries) overlap on 5 items (`Dalfampridine (4-AP)`, `Dimemorfan`, `JNJ-54175446`, `Sob-AM2`, and `Linoleic acid` under two labels) → **19 unique compounds**.
+- **Exact `CNS_Index` formula (custom heuristic, 0–100 scale):**  
+  ```text
+  safety    = 1.0 - mean(hERG, DILI, AMES, ClinTox)
+  CNS_Index = 100.0 * (0.40 * BBB_Martins
+                     + 0.15 * (1.0 - Pgp_Broccatelli)
+                     + 0.25 * safety
+                     + 0.20 * (CNS_MPO / 6.0))
+  ```
+  where `CNS_MPO` is a simplified 4-component RDKit core (`MW`, `cLogP`, `TPSA`, `HBD`) rescaled to `0–6`. Rankings depend directly on these chosen weights.
 - **Small-model uncertainty & missing external cross-check:**  
-  `TxGemma-2B-Predict` (`google/txgemma-2b-predict`) is a 2B-parameter model predicting TDC benchmark probabilities (`BBB_Martins`, `Pgp_Broccatelli`, `hERG`, `DILI`, `AMES`, `ClinTox`). Predictions have **not** yet been cross-checked against external tools (`SwissADME`, `pkCSM`, `admetSAR`) or experimental assays; high predicted `hERG` (`Dimemorfan = 0.96`, `LXR-623 = 0.98`) and `DILI` (`Sob-AM2 = 0.97`, `Tolebrutinib = 0.87`) flags highlight the need for wet-lab testing.
+  `TxGemma-2B-Predict` (`google/txgemma-2b-predict`) is a 2B-parameter model predicting TDC benchmark probabilities. Results have **not** yet been cross-checked against external tools (`SwissADME`, `pkCSM`, `admetSAR`) or wet-lab assays. High predicted `hERG` (`Dimemorfan = 0.96`, `LXR-623 = 0.98`) and `DILI` (`Sob-AM2 = 0.97`, `Tolebrutinib = 0.87`) flags require direct experimental testing.
 - **Isotope SMILES artifact:**  
-  In `Exp 3`, stripping deuterium isotopes for `D2-Linoleic acid` shifted RDKit's canonical double-bond representation relative to plain `Linoleic acid`, producing an artifactual drop in predicted `BBB_Martins` (`0.593 → 0.269`).
+  In `Exp 3`, stripping deuterium isotopes for `D2-Linoleic acid` altered RDKit's canonical double-bond ordering relative to plain `Linoleic acid`, causing an artifactual `BBB_Martins` drop (`0.593 → 0.269`).
 
 ---
 
-## 4. Clinical & Translational Plausibility of Mentioned Scaffolds
+## 4. Clinical & Translational Plausibility of Scaffolds
 
-- **`LXR-623` (WAY-252623):** In the Phase 1 single ascending-dose trial (Katz et al., *J. Clin. Pharmacol.* 2009), `LXR-623` showed target engagement (`ABCA1`/`ABCG1`) and crossed the BBB, **but produced mild-to-moderate CNS adverse events at the two highest doses (150 mg and 300 mg; all subjects at 300 mg)**, leading to **discontinuation of clinical development** for atherosclerosis. It should be viewed strictly as a **mechanistic tool compound**, not a ready-to-use MS drug lead.
+- **`LXR-623` (WAY-252623):** Discontinued after Phase 1 single ascending-dose study (Katz et al., *J. Clin. Pharmacol.* 2009; DOI: [`10.1177/0091270009335768`](https://doi.org/10.1177/0091270009335768)) due to mild-to-moderate **CNS adverse events** at 150 mg and 300 mg (all participants at 300 mg). Treat strictly as a **mechanistic tool compound**, not a clinical MS lead.
 - **`Liproxstatin-1`:** **Preclinical only**; lacks human safety or pharmacokinetic data.
-- **`Edaravone`:** Has established human safety data (approved CNS radical scavenger for ALS), though **not** validated for MS/GBS remyelination or microglial debris clearance.
+- **`Edaravone`:** Approved CNS radical scavenger for ALS (human safety data exist), but **unvalidated** for MS/GBS remyelination or microglial debris clearance.
 - **`Sob-AM2`:** Preclinical CNS-penetrant prodrug of `Sobetirome`; flagged with high predicted `DILI` (`0.971`).
 
 ---
 
-## 5. AI Assistance Disclosure & Citation Verification
+## 5. Model Licenses vs. Repository License
 
-- **AI assistance:** Initial brainstorming, script scaffolding, debugging, documentation drafting, and peer-style critique used large language models (ChatGPT, Claude, and Antigravity / Gemini). All simulations and model-inference runs were executed on local CPU or Kaggle GPUs (`showpsps`), and numerical outputs reported in `results/` come directly from those executed runs.
-- **Reference note:** Every biological citation should be verified against primary literature. Key verified sources referenced here:
-  - Jäkel et al. (2019), *Nature* — `GSE118257` (4 MS donors, 5 control donors).
-  - Katz et al. (2009), *J. Clin. Pharmacol.* — `LXR-623` Phase 1 CNS adverse events.
-  - *JCI* (2025) — TRAP-MS clemastine arm early halt & P2RX7/pyroptosis signature.
-  - *npj Regenerative Medicine* (Dec 11, 2026; `10.1038/s41536-026-00531-5`) — rapid `SOX10`/`OLIG2` human oligodendrocyte grafts *ex vivo*.
+The **MIT License** in [`LICENSE`](LICENSE) applies **only to this repository's code and documentation**, not to external model weights:
+- **`google/cellgemma-e4b`** ([model card](https://huggingface.co/google/cellgemma-e4b)): **Apache 2.0** (Gemma 4 E4B architecture).
+- **`google/txgemma-2b-predict`** ([model card](https://huggingface.co/google/txgemma-2b-predict)): **Health AI Developer Foundations (HAI-DEF) terms of use** (built on Gemma 2; gated acceptance required on Hugging Face).
+
+---
+
+## 6. AI Assistance Disclosure
+
+Initial concept brainstorming originated from **Dr. Abdelkarim Hamdani, MD** and **Dr. Sirine Khiari, MD**. Afterward, large language models (**ChatGPT, Claude, and Antigravity / Gemini**) were used to research related literature, develop and refine experimental ideas, scaffold and debug scripts, run peer-style critique, and draft documentation. AI tools are **not** listed as authors. All simulations and model-inference runs were executed on local CPU or Kaggle GPUs (`showpsps`), and numerical outputs reported in `results/` derive directly from those executed runs.
+
+---
+
+## 7. Primary References (Checked `2027-01-01`)
+
+- Jäkel S. et al. (2019). *Altered human oligodendrocyte heterogeneity in multiple sclerosis.* *Nature* 566, 543–547. DOI: [`10.1038/s41586-019-0903-2`](https://doi.org/10.1038/s41586-019-0903-2) — GEO `GSE118257` (4 progressive MS donors, 5 control donors). Checked `2027-01-01`.
+- Katz A. et al. (2009). *Safety, pharmacokinetics, and pharmacodynamics of single doses of LXR-623, a novel liver X-receptor agonist, in healthy participants.* *J. Clin. Pharmacol.* 49(6), 643–649. DOI: [`10.1177/0091270009335768`](https://doi.org/10.1177/0091270009335768) — Phase 1 CNS adverse events. Checked `2027-01-01`.
+- Kocot J. et al. (2025). *Clemastine fumarate accelerates accumulation of disability in progressive multiple sclerosis by enhancing pyroptosis.* *J. Clin. Invest.* DOI: [`10.1172/JCI183941`](https://doi.org/10.1172/JCI183941) — TRAP-MS early halt. Checked `2027-01-01`.
+- *Efficient generation of human oligodendrocyte grafts that restore myelin in adult human brain tissue.* *npj Regenerative Medicine* (Dec 11, 2026). DOI: [`10.1038/s41536-026-00531-5`](https://doi.org/10.1038/s41536-026-00531-5) — rapid `SOX10`/`OLIG2` human oligodendrocyte differentiation *ex vivo*. Checked `2027-01-01`.

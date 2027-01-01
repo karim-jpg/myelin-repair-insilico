@@ -1,0 +1,27 @@
+{
+  "title": "In Silico Myelin Repair & Synthetic Neural Insulation",
+  "description": "Exploratory, unvalidated in silico computational study targeting demyelinating diseases (multiple sclerosis and Guillain-Barré syndrome). (1) Biophysics (Exp 1-1d): In a 1D implicit Hines double-cable model with assumed collar and 4-AP parameters, combining a paranodal sealing collar (NodeLock) with local 4-AP raised the fraction of simulated designs reaching >=50% of healthy velocity from ~34% (4-AP alone) to ~50% (CNS) and ~49% (PNS/GBS); results depend on the swept parameter box and assumed collar/block efficacy. (2) Single-cell transcriptomics (Exp 2-2e): Zero-shot CellGemma-E4B (google/cellgemma-e4b) ranking on human MS snRNA-seq (GSE118257; 4 progressive MS donors, 5 control donors). Exp 2c/2d report nucleus-level pseudoreplicates (not independent donors); Exp 2e adds donor-level pseudobulk, decoys, and controls. LXR-623 was discontinued in Phase 1 after CNS adverse events (Katz et al., 2009), and Liproxstatin-1 is preclinical only. (3) Chemistry/ADMET (Exp 3, 3b): TxGemma-2B-Predict (google/txgemma-2b-predict) plus RDKit screening across 19 unique compounds (Edaravone ranked highest on a custom weighted CNS index; pending external ADMET cross-check). MIT License applies to this repository's code; model weights retain their own upstream licenses (Apache 2.0 for CellGemma-E4B; Health AI Developer Foundations terms for TxGemma-2B-Predict). Initial concept brainstorming by Dr. Abdelkarim Hamdani and Dr. Sirine Khiari; AI tools assisted in idea development, scripting, debugging, critique, and drafting.",
+  "upload_type": "software",
+  "license": "MIT",
+  "creators": [
+    {
+      "name": "Hamdani, Abdelkarim",
+      "affiliation": "Independent Researcher, MD (General Practitioner), Morocco",
+      "orcid": "0009-0007-5552-4118"
+    },
+    {
+      "name": "Khiari, Sirine",
+      "affiliation": "Independent Researcher, MD (General Practitioner), Tunisia"
+    }
+  ],
+  "keywords": [
+    "remyelination",
+    "multiple sclerosis",
+    "Guillain-Barre syndrome",
+    "synthetic myelin",
+    "cable theory",
+    "CellGemma",
+    "TxGemma",
+    "in silico"
+  ]
+}
