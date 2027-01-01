@@ -1,0 +1,13 @@
+name,role,smiles,MW,cLogP,TPSA,QED,CNS_MPO,PAINS,BBB_Martins,Pgp_Broccatelli,hERG,DILI,AMES,ClinTox,CNS_Index
+Edaravone,CNS radical scavenger (approved),CC1=NN(c2ccccc2)C(=O)C1,174.2,1.8,32.7,0.64,5.73,False,0.988,0.014,0.148,0.755,0.706,0.165,87.3
+Dalfampridine (4-AP),Kv1 blocker (Exp1b/3 anchor),Nc1ccncc1,94.1,0.66,38.9,0.51,5.71,False,1.0,0.016,0.469,0.818,0.731,0.037,85.9
+Liproxstatin-1,Ferroptosis inhibitor,Cc1nc2ccccc2n1CC1=NC2(CCCC2)C(=O)N1,282.3,2.19,59.3,0.92,5.75,False,0.998,0.531,0.777,0.622,0.223,0.202,79.7
+Dimemorfan,Sigma-1 agonist (Exp2/3 anchor),Cc1ccc2c(c1)[C@]13CCCC[C@H]1[C@H](C2)N(C)CC3,255.4,3.68,3.2,0.68,4.11,False,0.999,0.953,0.963,0.294,0.165,0.119,69.7
+Ferrostatin-1,Lipid-peroxidation brake,CCOC(=O)c1ccc(NCc2ccccc2)c(N)c1,270.3,3.06,64.3,0.65,5.21,False,0.731,0.245,0.99,0.755,0.321,0.076,69.5
+JNJ-54175446,CNS P2RX7 ant. (anchor),Cc1c(-c2cccc(Cl)c2)nn(C)c1C(=O)N1CCN(c2ccc(C(F)(F)F)cn2)CC1,463.9,4.43,54.3,0.58,3.82,False,0.974,0.893,0.867,0.679,0.085,0.321,66.1
+LXR-623,Clinical LXRb-biased agonist,O=C(Nc1ccc(C(F)(F)F)c(Cl)c1)c1ccc(OCCN2CCCC2)cc1,412.8,5.09,41.6,0.72,3.68,False,0.971,0.932,0.977,0.755,0.182,0.245,63.6
+Linoleic acid (ref.),Natural PUFA reference,CCCCC/C=C\C/C=C\CCCCCCCC(=O)O,280.5,5.88,37.3,0.32,4.15,False,0.593,0.438,0.881,0.562,0.223,0.06,60.2
+Sob-AM2,CNS TRbeta prodrug (anchor),CNC(=O)COc1c(C)cc(Cc2cccc(C(C)C)c2O)cc1C,341.5,3.85,58.6,0.84,4.61,False,0.651,0.679,0.622,0.971,0.119,0.076,60.0
+T0901317,Brain-penetrant LXR agonist,O=S(=O)(c1ccccc1)N(CC(F)(F)F)c1ccc(C(O)(C(F)(F)F)C(F)(F)F)cc1,481.3,4.76,57.6,0.63,3.13,False,0.679,0.793,0.98,0.777,0.029,0.014,54.4
+Bexarotene,RXR agonist (MS trial ref.),C=C(c1ccc(C(=O)O)cc1)c1ccc2c(c1)C(C)(C)CCC2(C)C,334.5,5.8,37.3,0.77,4.15,False,0.269,0.5,0.835,0.706,0.165,0.269,44.7
+GW3965,LXR agonist (#1 Exp2c microglia),CCC(CC)N(Cc1cccc(C(F)(F)F)c1)CC1(c2ccccc2)CCN(CC(=O)O)CC1,476.6,5.81,43.8,0.47,3.0,False,0.349,0.969,0.977,0.378,0.029,0.037,40.5

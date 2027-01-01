@@ -1,0 +1,11 @@
+perturbation,n_up,n_down,myelination,lipid_sterol,pyroptosis_inflam,ox_stress_ferroptosis,composite_score
+"Dimemorfan (sigma-1 agonist, 2026)",225,223,0.0,0.0,-0.3905,0.0,0.4686
+Sobetirome (TRbeta agonist),225,221,0.5,0.0,0.1306,0.0,0.3433
+CRISPR KO: P2RX7 (anti-pyroptosis),225,217,0.0,-0.1544,-0.3018,-0.1382,0.3264
+IFNG (negative control),224,224,0.0,0.0,-0.1892,-0.0971,0.2562
+CRISPRa: MYRF (master factor),225,224,-0.1502,0.0,0.2103,0.0,-0.4026
+Miconazole (EBP/sterol hit),225,221,-0.5,0.0,0.0,-0.2626,-0.4212
+"Clemastine (M1 ant., TRAP-MS hazard)",225,221,0.0,0.0,0.6046,0.0,-0.7255
+CRISPRa: SOX10 + OLIG2 (Dec 2026),225,223,0.0,-0.6309,0.2626,0.3562,-0.7374
+CRISPR KO: GPR17 (brake removal),223,225,0.0,-2.2697,-0.0267,-0.3869,-0.9867
+Combo: SOX10+OLIG2 + P2RX7 KO,224,212,0.0,-1.0616,0.9554,-0.2308,-1.608

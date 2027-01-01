@@ -1,0 +1,606 @@
+{
+  "microglia_replicates": {
+    "LXR-623 (BBB+ LXRb)": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "debris_clearance": 0.26264953503719357,
+          "pro_inflam": -0.17458343004804494,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.4721496510948475,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": -0.01863215960639597,
+          "pro_inflam": -0.20584683246043448,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.2283840393461254,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": -0.006773992378327431,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": -0.006773992378327431,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.24966889140452952,
+          "pro_inflam": 0.3783784771385511,
+          "anti_ferroptosis": 0.0,
+          "composite": -0.20438528116173177,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.27894294565112987,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.27894294565112987,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.27110955834028244,
+          "pro_inflam": 0.357644457209467,
+          "anti_ferroptosis": 0.0,
+          "composite": -0.15806379031107798,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.41929380759878143,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.41929380759878143,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.7876724828954814,
+          "pro_inflam": 0.5,
+          "anti_ferroptosis": 0.23981246656813146,
+          "composite": 0.283597469522734,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "debris_clearance_mean": 0.2805,
+      "debris_clearance_sem": 0.0896,
+      "debris_clearance_pct_pos": 75.0,
+      "pro_inflam_mean": 0.1069,
+      "pro_inflam_sem": 0.0947,
+      "pro_inflam_pct_pos": 37.5,
+      "anti_ferroptosis_mean": 0.03,
+      "anti_ferroptosis_sem": 0.03,
+      "anti_ferroptosis_pct_pos": 12.5,
+      "composite_mean": 0.1641,
+      "composite_sem": 0.0907,
+      "composite_pct_pos": 62.5
+    },
+    "GW3965 (Exp2c ref.)": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "debris_clearance": 0.3562071871080222,
+          "pro_inflam": -0.3072330051692723,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.7248867933111489,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.2559580248098155,
+          "pro_inflam": 0.03796337998603161,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.21040196882657758,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.09265791875027954,
+          "pro_inflam": 0.16929380759878143,
+          "anti_ferroptosis": 0.0,
+          "composite": -0.11049465036825817,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.42275413567223713,
+          "pro_inflam": -0.19342640361727081,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.6548658200129621,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.31546487678572877,
+          "pro_inflam": -0.1810425967800402,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.532715992921777,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 1.1057250921068789,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 1.1057250921068789,
+          "n_up": 59,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.9909707575574491,
+          "pro_inflam": 0.1965616322328226,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.755096798878062,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.5718964064459889,
+          "pro_inflam": -0.3562071871080222,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.9993450309756156,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "debris_clearance_mean": 0.514,
+      "debris_clearance_sem": 0.1266,
+      "debris_clearance_pct_pos": 100.0,
+      "pro_inflam_mean": -0.0793,
+      "pro_inflam_sem": 0.0744,
+      "pro_inflam_pct_pos": 37.5,
+      "anti_ferroptosis_mean": 0.0,
+      "anti_ferroptosis_sem": 0.0,
+      "anti_ferroptosis_pct_pos": 0.0,
+      "composite_mean": 0.6091,
+      "composite_sem": 0.1413,
+      "composite_pct_pos": 87.5
+    },
+    "Edaravone": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "debris_clearance": -0.1854490234153689,
+          "pro_inflam": -0.3333333333333333,
+          "anti_ferroptosis": 0.20801459767650948,
+          "composite": 0.2977568156552349,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.3562071871080222,
+          "pro_inflam": -0.1810425967800402,
+          "anti_ferroptosis": -0.2037950470905062,
+          "composite": 0.49194028440786797,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.25511661916934186,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.25511661916934186,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.4191333261272027,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.4191333261272027,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 1.0,
+          "pro_inflam": -0.494650542118226,
+          "anti_ferroptosis": 0.0,
+          "composite": 1.5935806505418713,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.40210732623754397,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.40210732623754397,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.0,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.0,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.38043026250847944,
+          "pro_inflam": 0.1781035935540111,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.16670595024366613,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "debris_clearance_mean": 0.3284,
+      "debris_clearance_sem": 0.1229,
+      "debris_clearance_pct_pos": 75.0,
+      "pro_inflam_mean": -0.1039,
+      "pro_inflam_sem": 0.0772,
+      "pro_inflam_pct_pos": 12.5,
+      "anti_ferroptosis_mean": 0.0005,
+      "anti_ferroptosis_sem": 0.0389,
+      "anti_ferroptosis_pct_pos": 12.5,
+      "composite_mean": 0.4533,
+      "composite_sem": 0.172,
+      "composite_pct_pos": 87.5
+    },
+    "Liproxstatin-1": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "debris_clearance": 0.40475670322447493,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.40475670322447493,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 1.1800313266566926,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 1.1800313266566926,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.38092975357145753,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.38092975357145753,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.4024084646932571,
+          "pro_inflam": -0.33070619240121857,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.7992558955747193,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.27023815442731974,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.27023815442731974,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.4290793271340132,
+          "pro_inflam": 0.19823986317056053,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.19119149132934057,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": -0.18665241123894338,
+          "pro_inflam": -0.3010299956639812,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.17458358355783404,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": -0.37006231356057123,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.3562071871080222,
+          "composite": -0.22757943871736236,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "debris_clearance_mean": 0.3138,
+      "debris_clearance_sem": 0.1639,
+      "debris_clearance_pct_pos": 75.0,
+      "pro_inflam_mean": -0.0542,
+      "pro_inflam_sem": 0.0621,
+      "pro_inflam_pct_pos": 12.5,
+      "anti_ferroptosis_mean": 0.0445,
+      "anti_ferroptosis_sem": 0.0445,
+      "anti_ferroptosis_pct_pos": 12.5,
+      "composite_mean": 0.3967,
+      "composite_sem": 0.1508,
+      "composite_pct_pos": 87.5
+    },
+    "Combo: LXR-623 + Liproxstatin-1": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "debris_clearance": 0.38685280723454163,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.38685280723454163,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.6306765580733931,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.6306765580733931,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.6163415595122188,
+          "pro_inflam": -0.20184908658209985,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.8585604634107387,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.7180131283668488,
+          "pro_inflam": 0.009169032860177395,
+          "anti_ferroptosis": 0.1810425967800402,
+          "composite": 0.779427327646652,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 1.1820879004699383,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": 0.0,
+          "composite": 1.1820879004699383,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": -0.016213934069629066,
+          "pro_inflam": 0.20584683246043448,
+          "anti_ferroptosis": -0.6475877382353941,
+          "composite": -0.5222652283163081,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.2765558081325462,
+          "pro_inflam": 0.0,
+          "anti_ferroptosis": -0.38685280723454163,
+          "composite": 0.12181468523872954,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "debris_clearance": 0.31773774645333647,
+          "pro_inflam": 0.21533827903669653,
+          "anti_ferroptosis": 0.0,
+          "composite": 0.05933181160930062,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "debris_clearance_mean": 0.514,
+      "debris_clearance_sem": 0.1271,
+      "debris_clearance_pct_pos": 87.5,
+      "pro_inflam_mean": 0.0286,
+      "pro_inflam_sem": 0.0469,
+      "pro_inflam_pct_pos": 37.5,
+      "anti_ferroptosis_mean": -0.1067,
+      "anti_ferroptosis_sem": 0.0955,
+      "anti_ferroptosis_pct_pos": 12.5,
+      "composite_mean": 0.4371,
+      "composite_sem": 0.1914,
+      "composite_pct_pos": 87.5
+    }
+  },
+  "opc_replicates": {
+    "Edaravone": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 59,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 59,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.3333333333333333,
+          "composite": -0.09999999999999999,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 59,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.17629143438888212,
+          "ox_stress": 0.0,
+          "composite": -0.21154972126665852,
+          "n_up": 60,
+          "n_down": 60
+        }
+      ],
+      "myelination_mean": 0.0,
+      "myelination_sem": 0.0,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.0294,
+      "pyroptosis_inflam_sem": 0.0294,
+      "pyroptosis_inflam_pct_pos": 16.7,
+      "ox_stress_mean": 0.0556,
+      "ox_stress_sem": 0.0556,
+      "ox_stress_pct_pos": 16.7,
+      "composite_mean": -0.0519,
+      "composite_sem": 0.0359,
+      "composite_pct_pos": 0.0
+    },
+    "Liproxstatin-1": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.24402414683444967,
+          "composite": -0.0732072440503349,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.16929380759878143,
+          "ox_stress": 0.0,
+          "composite": -0.2031525691185377,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.43067655807339306,
+          "composite": 0.12920296742201792,
+          "n_up": 58,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.6309297535714575,
+          "composite": -0.18927892607143726,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.2037950470905062,
+          "composite": 0.061138514127151856,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 59,
+          "n_down": 60
+        }
+      ],
+      "myelination_mean": 0.0,
+      "myelination_sem": 0.0,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.0282,
+      "pyroptosis_inflam_sem": 0.0282,
+      "pyroptosis_inflam_pct_pos": 16.7,
+      "ox_stress_mean": 0.0401,
+      "ox_stress_sem": 0.15,
+      "ox_stress_pct_pos": 33.3,
+      "composite_mean": -0.0459,
+      "composite_sem": 0.0549,
+      "composite_pct_pos": 33.3
+    },
+    "IFNG (neg. ctrl)": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 59,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.6309297535714575,
+          "ox_stress": 0.0,
+          "composite": -0.757115704285749,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 1.0,
+          "ox_stress": 0.0,
+          "composite": -1.2,
+          "n_up": 60,
+          "n_down": 59
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 60,
+          "n_down": 59
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": -0.3010299956639812,
+          "ox_stress": -0.010896966971263328,
+          "composite": 0.3645050848881564,
+          "n_up": 60,
+          "n_down": 60
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.43067655807339306,
+          "ox_stress": 0.0,
+          "composite": -0.5168118696880717,
+          "n_up": 58,
+          "n_down": 60
+        }
+      ],
+      "myelination_mean": 0.0,
+      "myelination_sem": 0.0,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.2934,
+      "pyroptosis_inflam_sem": 0.1964,
+      "pyroptosis_inflam_pct_pos": 50.0,
+      "ox_stress_mean": -0.0018,
+      "ox_stress_sem": 0.0018,
+      "ox_stress_pct_pos": 0.0,
+      "composite_mean": -0.3516,
+      "composite_sem": 0.236,
+      "composite_pct_pos": 16.7
+    }
+  }
+}

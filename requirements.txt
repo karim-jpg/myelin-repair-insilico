@@ -1,0 +1,9 @@
+numpy>=1.26
+scipy>=1.11
+matplotlib>=3.8
+# GPU experiments (Exp 2-3b):
+# torch>=2.2
+# transformers>=4.48
+# accelerate>=0.30
+# sentencepiece>=0.2
+# rdkit>=2024.03

@@ -1,0 +1,10 @@
+perturbation,n_up,n_down,myelination,lipid_sterol,pyroptosis_inflam,ox_stress_ferroptosis,composite_score
+Sob-AM2 (CNS TRbeta prodrug),145,148,0.0,0.0,0.0,-0.2626,0.0788
+Clemastine (TRAP-MS hazard),150,150,0.3155,0.0,0.208,0.2398,-0.006
+IFNG (negative control),261,21,0.1249,0.0,0.1366,0.0,-0.039
+JNJ-54175446 (CNS P2RX7 ant.),150,148,0.1714,-0.1464,0.1707,0.0,-0.1066
+Combo: Dimemorfan + Sob-AM2,270,21,0.0,0.0,0.3519,0.2398,-0.4942
+CRISPRa: SOX10 + OLIG2,150,150,0.0,-0.4058,0.25,0.0,-0.5029
+Combo: Dimemorfan + JNJ-54175446,149,150,-0.1478,-0.2789,0.2314,-0.1385,-0.5234
+Triple: Dim + JNJ + Sob-AM2,146,149,0.0,0.0,0.5,0.0,-0.6
+Dimemorfan (sigma-1),147,142,0.0,0.0,0.5135,0.0,-0.6162

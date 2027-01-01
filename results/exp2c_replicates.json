@@ -1,0 +1,608 @@
+{
+  "opc_replicates": {
+    "Sob-AM2": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.25,
+          "ox_stress": 0.0,
+          "composite": -0.3,
+          "n_up": 63,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 63,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.16794877895704194,
+          "composite": -0.05038463368711258,
+          "n_up": 64,
+          "n_down": 65
+        }
+      ],
+      "myelination_mean": 0.0,
+      "myelination_std": 0.0,
+      "myelination_sem": 0.0,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.0312,
+      "pyroptosis_inflam_std": 0.0884,
+      "pyroptosis_inflam_sem": 0.0312,
+      "pyroptosis_inflam_pct_pos": 12.5,
+      "ox_stress_mean": 0.021,
+      "ox_stress_std": 0.0594,
+      "ox_stress_sem": 0.021,
+      "ox_stress_pct_pos": 12.5,
+      "composite_mean": -0.0438,
+      "composite_std": 0.105,
+      "composite_sem": 0.0371,
+      "composite_pct_pos": 0.0
+    },
+    "Dimemorfan": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 119,
+          "n_down": 4
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.4949116587783223,
+          "composite": -0.14847349763349668,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.31546487678572877,
+          "composite": -0.09463946303571863,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 63,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.227670248696953,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.18790182470910757,
+          "composite": 0.28404079610968525,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.22424382421757544,
+          "composite": -0.06727314726527263,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "myelination_mean": 0.0285,
+      "myelination_std": 0.0805,
+      "myelination_sem": 0.0285,
+      "myelination_pct_pos": 12.5,
+      "pyroptosis_inflam_mean": 0.0,
+      "pyroptosis_inflam_std": 0.0,
+      "pyroptosis_inflam_sem": 0.0,
+      "pyroptosis_inflam_pct_pos": 0.0,
+      "ox_stress_mean": 0.1058,
+      "ox_stress_std": 0.2205,
+      "ox_stress_sem": 0.078,
+      "ox_stress_pct_pos": 37.5,
+      "composite_mean": -0.0033,
+      "composite_std": 0.1288,
+      "composite_sem": 0.0455,
+      "composite_pct_pos": 12.5
+    },
+    "JNJ-54175446": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.43067655807339306,
+          "composite": -0.12920296742201792,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": -0.19195872000656014,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.01437417186622944,
+          "composite": -0.1876464684466913,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.1965616322328226,
+          "composite": 0.05896848966984678,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.21810429198553155,
+          "ox_stress": 0.0,
+          "composite": -0.26172515038263783,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "myelination_mean": -0.024,
+      "myelination_std": 0.0679,
+      "myelination_sem": 0.024,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.0273,
+      "pyroptosis_inflam_std": 0.0771,
+      "pyroptosis_inflam_sem": 0.0273,
+      "pyroptosis_inflam_pct_pos": 12.5,
+      "ox_stress_mean": 0.0275,
+      "ox_stress_std": 0.1766,
+      "ox_stress_sem": 0.0624,
+      "ox_stress_pct_pos": 12.5,
+      "composite_mean": -0.065,
+      "composite_std": 0.1135,
+      "composite_sem": 0.0401,
+      "composite_pct_pos": 12.5
+    },
+    "Clemastine": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.18428883314870617,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.18428883314870617,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.25,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.38685280723454163,
+          "composite": 0.13394415782963753,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 64,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.21810429198553155,
+          "composite": 0.06543128759565946,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "myelination_mean": 0.0543,
+      "myelination_std": 0.102,
+      "myelination_sem": 0.0361,
+      "myelination_pct_pos": 25.0,
+      "pyroptosis_inflam_mean": 0.0,
+      "pyroptosis_inflam_std": 0.0,
+      "pyroptosis_inflam_sem": 0.0,
+      "pyroptosis_inflam_pct_pos": 0.0,
+      "ox_stress_mean": 0.0211,
+      "ox_stress_std": 0.1663,
+      "ox_stress_sem": 0.0588,
+      "ox_stress_pct_pos": 12.5,
+      "composite_mean": 0.048,
+      "composite_std": 0.0735,
+      "composite_sem": 0.026,
+      "composite_pct_pos": 37.5
+    },
+    "IFNG (neg. ctrl)": {
+      "n_cells": 8,
+      "per_cell": [
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.17458343004804494,
+          "ox_stress": 0.0,
+          "composite": -0.20950011605765392,
+          "n_up": 63,
+          "n_down": 64
+        },
+        {
+          "myelination": -0.23137821315975915,
+          "pyroptosis_inflam": 0.27894294565112987,
+          "ox_stress": 0.0,
+          "composite": -0.566109747941115,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": -0.3010299956639812,
+          "ox_stress": 0.39620788553954267,
+          "composite": 0.24237362913491461,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.0,
+          "ox_stress": -0.22424382421757544,
+          "composite": 0.06727314726527263,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": -0.227670248696953,
+          "pyroptosis_inflam": 0.4681170580689292,
+          "ox_stress": 0.0,
+          "composite": -0.789410718379668,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "myelination": 0.0,
+          "pyroptosis_inflam": 0.18208790046993825,
+          "ox_stress": 0.0,
+          "composite": -0.2185054805639259,
+          "n_up": 64,
+          "n_down": 65
+        }
+      ],
+      "myelination_mean": -0.0574,
+      "myelination_std": 0.1063,
+      "myelination_sem": 0.0376,
+      "myelination_pct_pos": 0.0,
+      "pyroptosis_inflam_mean": 0.1003,
+      "pyroptosis_inflam_std": 0.2301,
+      "pyroptosis_inflam_sem": 0.0814,
+      "pyroptosis_inflam_pct_pos": 50.0,
+      "ox_stress_mean": 0.0215,
+      "ox_stress_std": 0.1705,
+      "ox_stress_sem": 0.0603,
+      "ox_stress_pct_pos": 12.5,
+      "composite_mean": -0.1842,
+      "composite_std": 0.3437,
+      "composite_sem": 0.1215,
+      "composite_pct_pos": 25.0
+    }
+  },
+  "microglia_replicates": {
+    "GW3965 (LXR agonist)": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "debris_clearance": -0.249281712465393,
+          "pro_inflam": -0.17219543379409813,
+          "composite": -0.042647191912475235,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": -0.22423486152218813,
+          "pro_inflam": -0.21274605355336318,
+          "composite": 0.03106040274184768,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.3562071871080222,
+          "pro_inflam": 0.0,
+          "composite": 0.3562071871080222,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.6419226662395109,
+          "pro_inflam": -0.2890648263178879,
+          "composite": 0.9888004578209764,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 1.0,
+          "pro_inflam": -0.3813859252526344,
+          "composite": 1.4576631103031612,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.43067655807339306,
+          "pro_inflam": 0.6884280952482942,
+          "composite": -0.39543715622455994,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "debris_clearance_mean": 0.3259,
+      "debris_clearance_std": 0.4898,
+      "debris_clearance_sem": 0.2,
+      "debris_clearance_pct_pos": 66.7,
+      "pro_inflam_mean": -0.0612,
+      "pro_inflam_std": 0.3887,
+      "pro_inflam_sem": 0.1587,
+      "pro_inflam_pct_pos": 16.7,
+      "composite_mean": 0.3993,
+      "composite_std": 0.6974,
+      "composite_sem": 0.2847,
+      "composite_pct_pos": 66.7
+    },
+    "TREM2 agonist": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "debris_clearance": -0.22106472945750374,
+          "pro_inflam": 0.0,
+          "composite": -0.22106472945750374,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.0,
+          "pro_inflam": 0.0,
+          "composite": 0.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.5428595983469655,
+          "pro_inflam": -0.19823986317056053,
+          "composite": 0.7807474341516382,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.0,
+          "pro_inflam": -0.02374549302808876,
+          "composite": 0.02849459163370651,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.6309297535714575,
+          "pro_inflam": 0.0,
+          "composite": 0.6309297535714575,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": -0.4636482563659328,
+          "pro_inflam": 0.0,
+          "composite": -0.4636482563659328,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "debris_clearance_mean": 0.0815,
+      "debris_clearance_std": 0.4282,
+      "debris_clearance_sem": 0.1748,
+      "debris_clearance_pct_pos": 33.3,
+      "pro_inflam_mean": -0.037,
+      "pro_inflam_std": 0.0796,
+      "pro_inflam_sem": 0.0325,
+      "pro_inflam_pct_pos": 0.0,
+      "composite_mean": 0.1259,
+      "composite_std": 0.4852,
+      "composite_sem": 0.1981,
+      "composite_pct_pos": 50.0
+    },
+    "JNJ-54175446 (P2RX7 ant.)": {
+      "n_cells": 6,
+      "per_cell": [
+        {
+          "debris_clearance": 1.0,
+          "pro_inflam": 0.0,
+          "composite": 1.0,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.22106472945750374,
+          "pro_inflam": 0.3422634980438585,
+          "composite": -0.1896514681951265,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.04522672235840902,
+          "pro_inflam": -0.27894294565112987,
+          "composite": 0.37995825713976483,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.0,
+          "pro_inflam": 0.43344257102222805,
+          "composite": -0.5201310852266736,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": 0.18602601595516702,
+          "pro_inflam": 0.0,
+          "composite": 0.18602601595516702,
+          "n_up": 65,
+          "n_down": 65
+        },
+        {
+          "debris_clearance": -0.39111728700332604,
+          "pro_inflam": 0.17905223175104137,
+          "composite": -0.6059799651045756,
+          "n_up": 65,
+          "n_down": 65
+        }
+      ],
+      "debris_clearance_mean": 0.1769,
+      "debris_clearance_std": 0.4584,
+      "debris_clearance_sem": 0.1872,
+      "debris_clearance_pct_pos": 66.7,
+      "pro_inflam_mean": 0.1126,
+      "pro_inflam_std": 0.2603,
+      "pro_inflam_sem": 0.1063,
+      "pro_inflam_pct_pos": 50.0,
+      "composite_mean": 0.0417,
+      "composite_std": 0.607,
+      "composite_sem": 0.2478,
+      "composite_pct_pos": 50.0
+    }
+  }
+}

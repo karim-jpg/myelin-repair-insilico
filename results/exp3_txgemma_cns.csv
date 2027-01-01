@@ -1,0 +1,13 @@
+name,role,smiles,MW,cLogP,TPSA,QED,CNS_MPO,PAINS,BBB_Martins,Pgp_Broccatelli,hERG,DILI,AMES,ClinTox,CNS_Index
+Dalfampridine (4-AP),Kv blocker (bridge),Nc1ccncc1,94.1,0.66,38.9,0.51,5.71,False,1.0,0.016,0.469,0.818,0.731,0.037,85.9
+Metformin,OPC rejuvenation benchmark,CN(C)C(=N)NC(=N)N,129.2,-1.03,89.0,0.25,4.5,False,0.893,0.006,0.182,0.679,0.5,0.119,81.4
+Dimemorfan,Sigma-1 wrapping enhancer (#1 Exp2),Cc1ccc2c(c1)[C@]13CCCC[C@H]1[C@H](C2)N(C)CC3,255.4,3.68,3.2,0.68,4.11,False,0.999,0.953,0.963,0.294,0.165,0.119,69.7
+Clemastine,M1 ant. (TRAP-MS hazard),CN1CCC[C@H]1CCO[C@](C)(c1ccccc1)c1ccc(Cl)cc1,343.9,5.1,12.5,0.72,3.47,False,0.932,0.867,0.986,0.148,0.085,0.107,67.6
+JNJ-54175446,CNS P2RX7 antagonist,Cc1c(-c2cccc(Cl)c2)nn(C)c1C(=O)N1CCN(c2ccc(C(F)(F)F)cn2)CC1,463.9,4.43,54.3,0.58,3.82,False,0.974,0.893,0.867,0.679,0.085,0.321,66.1
+Clotrimazole,EBP / sterol hit,Clc1ccccc1C(c1ccccc1)(c1ccccc1)n1ccnc1,344.8,5.38,17.8,0.45,3.67,False,0.915,0.984,0.818,0.706,0.378,0.223,60.8
+Linoleic acid (LA),Natural lipid (control),CCCCC/C=C\C/C=C\CCCCCCCC(=O)O,280.5,5.88,37.3,0.32,4.15,False,0.593,0.438,0.881,0.562,0.223,0.06,60.2
+Sob-AM2,Sobetirome CNS prodrug,CNC(=O)COc1c(C)cc(Cc2cccc(C(C)C)c2O)cc1C,341.5,3.85,58.6,0.84,4.61,False,0.651,0.679,0.622,0.971,0.119,0.076,60.0
+Miconazole,EBP / sterol hit,Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1,416.1,6.45,27.1,0.46,3.41,False,0.706,0.98,0.998,0.731,0.438,0.133,50.5
+Tolebrutinib,CNS BTK inhibitor (pMS),C=CC(=O)N1CCC[C@H](n2[nH]c3c(Nc4ccc(Oc5ccccc5)cc4)nccc3c2=O)C1,455.5,4.61,92.3,0.41,2.91,True,0.755,0.99,0.953,0.867,0.349,0.438,48.8
+D2-Linoleic acid (D-PUFA),Oxidation-hardened lipid,[2H]C([2H])(/C=C\CCCCC)/C=C\CCCCCCCC(=O)O,282.5,5.88,37.3,0.32,4.15,False,0.269,0.531,0.755,0.593,0.119,0.026,47.3
+Sobetirome,TRbeta agonist (#2 Exp2),Cc1cc(Cc2cccc(C(C)C)c2O)cc(C)c1OCC(=O)O,328.4,4.19,66.8,0.83,4.36,False,0.321,0.977,0.852,0.953,0.223,0.202,38.8

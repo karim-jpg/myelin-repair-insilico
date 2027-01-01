@@ -1,0 +1,20 @@
+cff-version: 1.2.0
+title: "In Silico Myelin Repair & Synthetic Neural Insulation"
+message: "If you use these simulations, scripts, or hypotheses in your research, please cite this repository."
+type: software
+authors:
+  - alias: "karim-jpg"
+url: "https://github.com/karim-jpg/myelin-repair-insilico"
+repository-code: "https://github.com/karim-jpg/myelin-repair-insilico"
+date-released: "2027-01-01"
+version: "1.0.0"
+license: MIT
+keywords:
+  - remyelination
+  - multiple-sclerosis
+  - guillain-barre-syndrome
+  - synthetic-myelin
+  - cable-theory
+  - cellgemma
+  - txgemma
+  - computational-biology
