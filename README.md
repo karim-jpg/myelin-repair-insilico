@@ -16,7 +16,7 @@
 | :--- | :--- | :--- |
 | **Collar + `4-AP` cable simulations (`Exp 1–1d`)** | **Supported (as simulations of the stated model)** | Complementary; neither dominates at `≥ 50%` healthy velocity. Combining `collar_boost = 0.35` + localized `85%` `4-AP` adds **`+15.5 pp`** over `4-AP` alone (`50.0%` CNS, `49.1%` PNS/GBS). `Exp 1d` shows a collar must recover **≥ ~35% of the seal deficit** to add substantial gain. |
 | **ADMET / BBB screen (`Exp 3, 3b, 3c`, 19 unique compounds)** | **Cross-checked (moderate agreement)** | `TxGemma-2B-Predict` vs deterministic **BOILED-Egg** agreed on **`12/19 (63.2%)`** BBB calls (`Spearman ρ = 0.384`, `p = 0.105`). **Both methods agree** that **`Edaravone`**, **`Dalfampridine (4-AP)`**, and **`Liproxstatin-1`** are BBB+; polar/ionizable outliers disagreed. |
-| **`CellGemma-E4B` microglia screen (`Exp 2–2g`)** | **Closed — negative methodological result** | Even after removing `Immune_cells` and `Macrophages` (`Exp 2g`, pure `Microglia_Macrophages` only), **both pre-specified stop-rule criteria FAILED**: `Combo − Glucose decoy = +0.361 ± 0.658` (CI includes `0`) and **`names-only` retained only `14.5%`** (vs **`92.4%` for drug-names-blinded**). Zero-shot `CellGemma` chapter is closed. |
+| **`CellGemma-E4B` microglia screen (`Exp 2–2g`)** | **Closed — negative methodological result** | Even after removing `Immune_cells` and `Macrophages` (`Exp 2g`, pure `Microglia_Macrophages` only; `4` MS / `2` CTR baselines), **no support for drug-specific signal (n = 4 donors, low power)**. Both pre-specified stop-rule criteria failed (`Combo − Glucose decoy = +0.361 ± 0.658`, CI includes `0`; `names-only` retained `14.5%` vs `92.4%` blinded), and the screen failed its own negative control (`IFNG` `+0.338` > `Vehicle` `+0.137`). |
 
 ---
 
@@ -39,8 +39,8 @@ Within the sampled parameter box (`thickness d ∈ [20, 800] nm`, `initial seal_
    - `Combo` donor mean dropped from `+1.526` (`Exp 2e`) to **`+0.494 ± 0.150`** (`n = 4` MS donor baselines).
    - **Criterion 1 (`Combo − Glucose decoy` 95% `t`-CI excludes `0`):** **FAILED** (`+0.361 ± 0.658`, `3/4` positive).
    - **Criterion 2 (`names-only` retains `≥ 0.50` of `Combo`):** **FAILED** (**`0.145`**, i.e., `14.5%`).
-   - Meanwhile **`Combo (drug names blinded)` retained `0.924` (`92.4%`)**, showing the score comes almost entirely from **prompt mechanism keywords**, not drug-specific knowledge. `IFNG` negative ctrl scored `+0.338` (above `Vehicle` `+0.137`), and `ABCG1` remained **`0.0%`** across all 13 arms.
-   - **Verdict:** **`FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER`**. We report this transparently as a cautionary methodological finding for zero-shot LLM perturbation screening.
+   - Meanwhile **`Combo (drug names blinded)` retained `0.924` (`92.4%`)**, showing the score comes almost entirely from **prompt mechanism keywords**, not drug-specific knowledge. The screen also **failed its own negative control** (`IFNG` scored `+0.338`, above `Vehicle` `+0.137`), showing the screen is uninformative here, and `ABCG1` remained **`0.0%`** across all 13 arms.
+   - **Verdict:** **`FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER`** — *no support for drug-specific signal (n = 4 donors, low power; baseline built from only 2 control donors — not proof of a null).* We report this transparently as a cautionary methodological finding for zero-shot LLM perturbation screening.
 
 ![Exp 2g clean Microglia_Macrophages text ablation](figures/exp2g_clean_microglia.png)
 

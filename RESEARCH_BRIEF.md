@@ -16,8 +16,8 @@
    After auditing cell-type contamination (`Immune_cells` and `Macrophages` inside `Exp 2e/2f`), the **pre-registered clean re-run on pure `Microglia_Macrophages` only (`Exp 2g`, committed at `3e9c99d` before running)** dropped `Combo` from `+1.526` → **`+0.494 ± 0.150`** and **failed both pre-specified stop-rule criteria**:
    - `Combo − Glucose decoy = +0.361 ± 0.658` (`3/4` positive; **95% `t`-CI includes `0`**).
    - `Combo (names only)` retained only **`14.5%`** (`+0.072`), whereas **`Combo (drug names blinded)` retained `92.4%`** (`+0.456`).
-   - `IFNG` negative ctrl scored `+0.338` (above `Vehicle` `+0.137`); `ABCG1` remained `0.0%` across all 13 arms.
-   - **Verdict:** **`FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER`**. (`LXR-623` was also discontinued in Phase 1 due to CNS adverse events — Katz et al., 2009; `Liproxstatin-1` is preclinical only.)
+   - The screen also **failed its own negative control** (`IFNG` scored `+0.338`, above `Vehicle` `+0.137`), and `ABCG1` remained `0.0%` across all 13 arms.
+   - **Verdict:** **`FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER`** — *no support for drug-specific signal (n = 4 donors, low power; baseline built from only 2 control donors).* (`LXR-623` was also discontinued in Phase 1 due to CNS adverse events — Katz et al., 2009; `Liproxstatin-1` is preclinical only.)
 
 3. **Cross-checked preliminary ADMET (`Exp 3, 3b, 3c`, 19 unique compounds):**  
    `TxGemma-2B-Predict` vs deterministic **BOILED-Egg** agreed on **`12/19 (63.2%)`** BBB calls (`Spearman ρ = 0.384`, `p = 0.105`). **Consensus BBB+ top scaffolds (both agree):** **`Edaravone`**, **`Dalfampridine (4-AP)`**, and **`Liproxstatin-1`**. Ready for optional SwissADME web check via `results/unique_19_compounds.smi`.
