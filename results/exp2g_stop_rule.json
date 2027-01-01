@@ -1,0 +1,35 @@
+{
+  "cell_type_filter": "Microglia_Macrophages only (Immune_cells & Macrophages excluded)",
+  "n_ms_donors": 4,
+  "n_ctr_donors_in_baseline": 2,
+  "combo_mean": 0.494,
+  "retention": {
+    "Glucose decoy (length-matched)": 0.269,
+    "Combo (drug names blinded)": 0.924,
+    "Combo (names only)": 0.145
+  },
+  "criterion_1_combo_minus_glucose_ci_gt_0": {
+    "passed": false,
+    "contrast": {
+      "a": "Combo: LXR-623 + Liproxstatin-1",
+      "b": "Glucose decoy (length-matched)",
+      "n_donors": 4,
+      "mean_diff": 0.3611,
+      "ci95": 0.6581,
+      "n_donors_positive": 3,
+      "ci_excludes_0": false,
+      "per_donor_diff": {
+        "MS121": 0.5398,
+        "MS122": -0.2172,
+        "MS176": 0.3778,
+        "MS242": 0.744
+      }
+    }
+  },
+  "criterion_2_names_only_retention_ge_0.5": {
+    "passed": false,
+    "names_only_retention": 0.145,
+    "threshold": 0.5
+  },
+  "verdict": "FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER"
+}

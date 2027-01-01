@@ -1,0 +1,671 @@
+{
+  "list_length_and_canonical_targets": {
+    "Combo (drug names blinded)": {
+      "n_runs": 12,
+      "mean_n_up": 59.8,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    },
+    "Combo (names only)": {
+      "n_runs": 12,
+      "mean_n_up": 65.2,
+      "mean_n_down": 54.7,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    },
+    "Combo: LXR-623 + Liproxstatin-1": {
+      "n_runs": 12,
+      "mean_n_up": 59.8,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.083,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Edaravone": {
+      "n_runs": 12,
+      "mean_n_up": 59.9,
+      "mean_n_down": 59.8,
+      "ABCA1_up": 0.167,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    },
+    "Edaravone (blinded)": {
+      "n_runs": 12,
+      "mean_n_up": 59.7,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Edaravone (names only)": {
+      "n_runs": 12,
+      "mean_n_up": 59.3,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.083,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "GW3965 (LXR positive ctrl)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Glucose decoy (length-matched)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "IFNG (negative ctrl)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 59.8,
+      "ABCA1_up": 0.083,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "LXR-623 (BBB+ LXRb)": {
+      "n_runs": 12,
+      "mean_n_up": 59.8,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.167,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Liproxstatin-1": {
+      "n_runs": 12,
+      "mean_n_up": 60.6,
+      "mean_n_down": 59.2,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.25
+    },
+    "Sucrose (inert decoy)": {
+      "n_runs": 12,
+      "mean_n_up": 59.7,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Vehicle (0.1% DMSO)": {
+      "n_runs": 12,
+      "mean_n_up": 59.9,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.083,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    }
+  },
+  "composite_drivers_vs_vehicle": {
+    "Combo: LXR-623 + Liproxstatin-1": [
+      [
+        "IL18",
+        0.1565
+      ],
+      [
+        "HLA-DRA",
+        0.1481
+      ],
+      [
+        "CCL4",
+        0.0844
+      ],
+      [
+        "NFKBIA",
+        0.0792
+      ],
+      [
+        "CCL3",
+        0.0634
+      ],
+      [
+        "APOC1",
+        0.0499
+      ],
+      [
+        "NLRP3",
+        0.0413
+      ],
+      [
+        "CD9",
+        0.0216
+      ],
+      [
+        "SPP1",
+        0.0206
+      ],
+      [
+        "IL1B",
+        0.0198
+      ]
+    ],
+    "Edaravone": [
+      [
+        "HLA-DRA",
+        0.1481
+      ],
+      [
+        "NFKBIA",
+        0.1155
+      ],
+      [
+        "CCL4",
+        0.0844
+      ],
+      [
+        "CCL3",
+        0.0634
+      ],
+      [
+        "MSR1",
+        0.0628
+      ],
+      [
+        "CD68",
+        0.0357
+      ],
+      [
+        "IL18",
+        0.0282
+      ],
+      [
+        "NLRP3",
+        0.0218
+      ],
+      [
+        "IL6",
+        0.0215
+      ],
+      [
+        "STAT1",
+        0.0181
+      ]
+    ],
+    "Combo (drug names blinded)": [
+      [
+        "HLA-DRA",
+        0.1078
+      ],
+      [
+        "IL18",
+        0.0786
+      ],
+      [
+        "APOC1",
+        0.0669
+      ],
+      [
+        "CCL3",
+        0.0634
+      ],
+      [
+        "CCL4",
+        0.0623
+      ],
+      [
+        "NFKBIA",
+        0.051
+      ],
+      [
+        "SPP1",
+        0.0428
+      ],
+      [
+        "NLRP3",
+        0.0356
+      ],
+      [
+        "CD9",
+        0.0216
+      ],
+      [
+        "IL6",
+        0.0215
+      ]
+    ],
+    "Combo (names only)": [
+      [
+        "HLA-DRA",
+        0.1202
+      ],
+      [
+        "CCL4",
+        0.0844
+      ],
+      [
+        "CCL3",
+        0.0634
+      ],
+      [
+        "IL18",
+        0.051
+      ],
+      [
+        "NFKBIA",
+        0.0293
+      ],
+      [
+        "STAT1",
+        0.0181
+      ],
+      [
+        "CXCL10",
+        0.0172
+      ],
+      [
+        "CTSD",
+        0.0155
+      ],
+      [
+        "IL6",
+        0.0055
+      ],
+      [
+        "PRDX1",
+        0.0028
+      ]
+    ],
+    "Glucose decoy (length-matched)": [
+      [
+        "HLA-DRA",
+        0.1481
+      ],
+      [
+        "CCL3",
+        0.0634
+      ],
+      [
+        "CCL4",
+        0.049
+      ],
+      [
+        "NFKBIA",
+        0.0373
+      ],
+      [
+        "CXCL10",
+        0.0263
+      ],
+      [
+        "IL6",
+        0.0215
+      ],
+      [
+        "STAT1",
+        0.0181
+      ],
+      [
+        "CD74",
+        0.0175
+      ],
+      [
+        "AXL",
+        0.0146
+      ],
+      [
+        "APOC1",
+        0.0124
+      ]
+    ]
+  },
+  "top_up_genes_first40": {
+    "Combo: LXR-623 + Liproxstatin-1": [
+      [
+        "SH3BGRL3",
+        9
+      ],
+      [
+        "MS4A7",
+        7
+      ],
+      [
+        "FCER1G",
+        6
+      ],
+      [
+        "FCGR2A",
+        6
+      ],
+      [
+        "DUSP2",
+        6
+      ],
+      [
+        "SLAMF8",
+        6
+      ],
+      [
+        "NOTCH2",
+        6
+      ],
+      [
+        "NUPR1",
+        5
+      ],
+      [
+        "MX2",
+        5
+      ],
+      [
+        "APOBEC3A",
+        5
+      ],
+      [
+        "ASAH1",
+        5
+      ],
+      [
+        "CD99",
+        5
+      ],
+      [
+        "CD3E",
+        5
+      ],
+      [
+        "CACNA1A",
+        4
+      ],
+      [
+        "HS3ST2",
+        4
+      ]
+    ],
+    "Edaravone": [
+      [
+        "SH3BGRL3",
+        8
+      ],
+      [
+        "S100A4",
+        8
+      ],
+      [
+        "CD68",
+        7
+      ],
+      [
+        "FCGR2A",
+        7
+      ],
+      [
+        "CD99",
+        6
+      ],
+      [
+        "SLAMF8",
+        6
+      ],
+      [
+        "MMP14",
+        5
+      ],
+      [
+        "MS4A4A",
+        5
+      ],
+      [
+        "VCAN",
+        5
+      ],
+      [
+        "CD300C",
+        5
+      ],
+      [
+        "GM2A",
+        4
+      ],
+      [
+        "C15ORF48",
+        4
+      ],
+      [
+        "LILRB2",
+        4
+      ],
+      [
+        "CD3E",
+        4
+      ],
+      [
+        "HACD4",
+        4
+      ]
+    ],
+    "Vehicle (0.1% DMSO)": [
+      [
+        "SH3BGRL3",
+        8
+      ],
+      [
+        "CXCL8",
+        7
+      ],
+      [
+        "SAT1",
+        7
+      ],
+      [
+        "CD68",
+        6
+      ],
+      [
+        "HLA-C",
+        6
+      ],
+      [
+        "CEBPB",
+        6
+      ],
+      [
+        "FCGR2A",
+        6
+      ],
+      [
+        "IL7R",
+        6
+      ],
+      [
+        "DUSP1",
+        5
+      ],
+      [
+        "FTH1",
+        5
+      ],
+      [
+        "CD99",
+        5
+      ],
+      [
+        "CD7",
+        5
+      ],
+      [
+        "HLA-DRA",
+        5
+      ],
+      [
+        "SAMSN1",
+        5
+      ],
+      [
+        "LRP10",
+        5
+      ]
+    ],
+    "Glucose decoy (length-matched)": [
+      [
+        "FCGR2A",
+        9
+      ],
+      [
+        "CD68",
+        7
+      ],
+      [
+        "TSC22D3",
+        6
+      ],
+      [
+        "TRPM2",
+        6
+      ],
+      [
+        "IMPA2",
+        6
+      ],
+      [
+        "C1ORF162",
+        6
+      ],
+      [
+        "CD300C",
+        6
+      ],
+      [
+        "VAMP5",
+        5
+      ],
+      [
+        "RPS26",
+        5
+      ],
+      [
+        "AIF1",
+        5
+      ],
+      [
+        "BASP1",
+        4
+      ],
+      [
+        "FAP",
+        4
+      ],
+      [
+        "CD99",
+        4
+      ],
+      [
+        "ASAH1",
+        4
+      ],
+      [
+        "RPL7",
+        4
+      ]
+    ],
+    "Combo (names only)": [
+      [
+        "FCGR2A",
+        8
+      ],
+      [
+        "SH3BGRL3",
+        7
+      ],
+      [
+        "MS4A7",
+        7
+      ],
+      [
+        "WDSUB1",
+        7
+      ],
+      [
+        "CD68",
+        6
+      ],
+      [
+        "C1ORF162",
+        6
+      ],
+      [
+        "FCER1G",
+        5
+      ],
+      [
+        "EVI2A",
+        5
+      ],
+      [
+        "THEMIS2",
+        5
+      ],
+      [
+        "ASAH1",
+        5
+      ],
+      [
+        "MX2",
+        5
+      ],
+      [
+        "TREM1",
+        5
+      ],
+      [
+        "CD99",
+        5
+      ],
+      [
+        "MMP14",
+        4
+      ],
+      [
+        "IFITM1",
+        4
+      ]
+    ]
+  }
+}

@@ -1,0 +1,53 @@
+donor,group,perturbation,role,anti_ferroptosis,composite,debris_clearance,n_seeds,pro_inflam
+MS121,microglia,Combo (drug names blinded),reference,-0.1052,0.6615,0.6265,3,-0.0642
+MS122,microglia,Combo (drug names blinded),reference,0.0,0.6248,0.5219,3,-0.0857
+MS176,microglia,Combo (drug names blinded),reference,0.0,0.351,0.4079,3,0.0474
+MS242,microglia,Combo (drug names blinded),reference,0.0603,0.188,0.2672,3,0.0861
+MS121,microglia,Combo (names only),reference,0.0,-0.3747,-0.3026,3,0.0601
+MS122,microglia,Combo (names only),reference,0.0,0.2981,0.351,3,0.0441
+MS176,microglia,Combo (names only),reference,0.0631,0.793,0.5677,3,-0.1667
+MS242,microglia,Combo (names only),reference,-0.0549,-0.4299,0.0,3,0.34
+MS121,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0,0.5792,0.2253,3,-0.2949
+MS122,microglia,Combo: LXR-623 + Liproxstatin-1,test,-0.065,0.4152,0.4412,3,0.0
+MS176,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0673,0.4101,0.3333,3,-0.0415
+MS242,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0,0.5715,0.1619,3,-0.3414
+MS121,microglia,Edaravone,test,0.3964,1.1841,0.7383,3,-0.2394
+MS122,microglia,Edaravone,test,-0.065,0.3973,0.3487,3,-0.0622
+MS176,microglia,Edaravone,test,0.0833,0.7762,0.7428,3,0.0
+MS242,microglia,Edaravone,test,-0.0853,-0.2172,-0.0569,3,0.1052
+MS121,microglia,Edaravone (blinded),reference,0.0603,-0.3875,-0.2485,3,0.1359
+MS122,microglia,Edaravone (blinded),reference,-0.065,-0.0682,0.2808,3,0.2692
+MS176,microglia,Edaravone (blinded),reference,0.0,-0.416,-0.1324,3,0.2363
+MS242,microglia,Edaravone (blinded),reference,0.0,-0.0683,0.0,3,0.0569
+MS121,microglia,Edaravone (names only),reference,0.0,0.3263,0.5466,3,0.1836
+MS122,microglia,Edaravone (names only),reference,0.0,0.515,0.515,3,0.0
+MS176,microglia,Edaravone (names only),reference,0.1867,0.226,0.4039,3,0.2105
+MS242,microglia,Edaravone (names only),reference,0.0,-0.1054,0.0661,3,0.1429
+MS121,microglia,GW3965 (LXR positive ctrl),positive,0.0693,0.9549,0.7752,3,-0.1266
+MS122,microglia,GW3965 (LXR positive ctrl),positive,0.0141,0.2055,0.1101,3,-0.0747
+MS176,microglia,GW3965 (LXR positive ctrl),positive,-0.0661,0.3125,0.339,3,0.0
+MS242,microglia,GW3965 (LXR positive ctrl),positive,0.0,-0.104,-0.0564,3,0.0396
+MS121,microglia,Glucose decoy (length-matched),decoy,0.0,0.0394,0.0354,3,-0.0034
+MS122,microglia,Glucose decoy (length-matched),decoy,0.0718,0.6324,0.6605,3,0.0474
+MS176,microglia,Glucose decoy (length-matched),decoy,-0.1341,0.0323,0.1235,3,0.0313
+MS242,microglia,Glucose decoy (length-matched),decoy,0.0,-0.1724,0.0597,3,0.1934
+MS121,microglia,IFNG (negative ctrl),negative,0.3333,0.6785,0.4678,3,-0.0645
+MS122,microglia,IFNG (negative ctrl),negative,0.0,-0.0374,0.215,3,0.2103
+MS176,microglia,IFNG (negative ctrl),negative,0.0686,0.5678,0.6525,3,0.0935
+MS242,microglia,IFNG (negative ctrl),negative,0.0,0.1436,0.1436,3,0.0
+MS121,microglia,LXR-623 (BBB+ LXRb),test,0.0727,0.118,-0.111,3,-0.1667
+MS122,microglia,LXR-623 (BBB+ LXRb),test,0.2487,0.7696,0.5971,3,-0.0608
+MS176,microglia,LXR-623 (BBB+ LXRb),test,0.2341,0.3042,0.1878,3,-0.0189
+MS242,microglia,LXR-623 (BBB+ LXRb),test,0.0,0.3837,0.4959,3,0.0934
+MS121,microglia,Liproxstatin-1,test,-0.0577,0.0629,0.0881,3,0.0017
+MS122,microglia,Liproxstatin-1,test,0.1426,0.187,0.2023,3,0.0603
+MS176,microglia,Liproxstatin-1,test,0.0614,0.1794,0.0392,3,-0.0964
+MS242,microglia,Liproxstatin-1,test,-0.0693,0.3906,0.0,3,-0.3486
+MS121,microglia,Sucrose (inert decoy),decoy,0.2703,0.3952,0.2871,3,0.0
+MS122,microglia,Sucrose (inert decoy),decoy,0.1052,-0.0833,0.2306,3,0.2966
+MS176,microglia,Sucrose (inert decoy),decoy,-0.0591,0.4868,0.5988,3,0.0737
+MS242,microglia,Sucrose (inert decoy),decoy,-0.0607,0.3174,0.3417,3,0.0
+MS121,microglia,Vehicle (0.1% DMSO),decoy,0.5986,0.1528,0.596,3,0.5689
+MS122,microglia,Vehicle (0.1% DMSO),decoy,0.1399,0.224,0.58,3,0.3433
+MS176,microglia,Vehicle (0.1% DMSO),decoy,0.0693,0.5026,0.5622,3,0.0728
+MS242,microglia,Vehicle (0.1% DMSO),decoy,0.0686,-0.3317,0.1712,3,0.442
