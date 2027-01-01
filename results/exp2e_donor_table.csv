@@ -1,0 +1,51 @@
+donor,group,perturbation,role,anti_ferroptosis,composite,debris_clearance,myelination,n_seeds,ox_stress,pro_inflam,pyroptosis_inflam
+MS121,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0,0.8836,0.907,,3,,0.0195,
+MS122,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0,1.6868,1.0667,,3,,-0.5168,
+MS176,microglia,Combo: LXR-623 + Liproxstatin-1,test,0.0,2.3768,1.0,,3,,-1.1473,
+MS242,microglia,Combo: LXR-623 + Liproxstatin-1,test,-0.0564,1.1548,1.0,,3,,-0.1478,
+MS121,microglia,Edaravone,test,0.0,0.798,0.3118,,3,,-0.4052,
+MS122,microglia,Edaravone,test,-0.0591,1.439,0.9365,,3,,-0.4385,
+MS176,microglia,Edaravone,test,0.0,0.6093,0.0379,,3,,-0.4762,
+MS242,microglia,Edaravone,test,-0.1389,1.1053,0.8163,,3,,-0.2871,
+MS121,microglia,GW3965 (LXR positive ctrl),positive,0.0,0.287,0.2973,,3,,0.0086,
+MS122,microglia,GW3965 (LXR positive ctrl),positive,-0.0582,0.3978,0.5015,,3,,0.067,
+MS176,microglia,GW3965 (LXR positive ctrl),positive,-0.0737,1.1152,0.3925,,3,,-0.6268,
+MS242,microglia,GW3965 (LXR positive ctrl),positive,0.0,1.2459,0.806,,3,,-0.3666,
+MS121,microglia,IFNG (negative ctrl),negative,0.0,0.0966,0.0069,,3,,-0.0747,
+MS122,microglia,IFNG (negative ctrl),negative,0.0,0.3206,-0.0582,,3,,-0.3156,
+MS176,microglia,IFNG (negative ctrl),negative,0.0,-0.226,-0.226,,3,,0.0,
+MS242,microglia,IFNG (negative ctrl),negative,-0.189,0.2596,0.0709,,3,,-0.2202,
+MS121,microglia,LXR-623 (BBB+ LXRb),test,0.0,0.5057,0.2668,,3,,-0.1991,
+MS122,microglia,LXR-623 (BBB+ LXRb),test,0.0,0.7591,-0.0933,,3,,-0.7103,
+MS176,microglia,LXR-623 (BBB+ LXRb),test,0.0,1.0204,-0.0856,,3,,-0.9217,
+MS242,microglia,LXR-623 (BBB+ LXRb),test,0.0,0.0532,0.1393,,3,,0.0718,
+MS121,microglia,Liproxstatin-1,test,0.0,0.9788,0.773,,3,,-0.1715,
+MS122,microglia,Liproxstatin-1,test,0.0,1.2142,0.9406,,3,,-0.228,
+MS176,microglia,Liproxstatin-1,test,0.0,-0.2434,-0.1207,,3,,0.1022,
+MS242,microglia,Liproxstatin-1,test,-0.064,0.934,0.8834,,3,,-0.0635,
+MS121,microglia,Sucrose (inert decoy),decoy,0.0,-0.6522,-0.1433,,3,,0.424,
+MS122,microglia,Sucrose (inert decoy),decoy,0.0,-0.0887,0.152,,3,,0.2006,
+MS176,microglia,Sucrose (inert decoy),decoy,0.0,-0.1014,0.1314,,3,,0.194,
+MS242,microglia,Sucrose (inert decoy),decoy,-0.1205,1.2273,0.9403,,3,,-0.2793,
+MS121,microglia,Vehicle (0.1% DMSO),decoy,0.0,0.1282,0.377,,3,,0.2073,
+MS122,microglia,Vehicle (0.1% DMSO),decoy,0.0,-0.7929,-0.0887,,3,,0.5868,
+MS176,microglia,Vehicle (0.1% DMSO),decoy,0.0,0.1159,0.0588,,3,,-0.0476,
+MS242,microglia,Vehicle (0.1% DMSO),decoy,-0.0727,0.7343,0.6667,,3,,-0.0806,
+MS121,opc,Clemastine (OPC positive ctrl),positive,,-0.5149,,0.0,3,0.7103,,0.2515
+MS122,opc,Clemastine (OPC positive ctrl),positive,,0.0737,,0.0737,3,0.0,,0.0
+MS176,opc,Clemastine (OPC positive ctrl),positive,,-0.272,,0.0,3,0.391,,0.129
+MS121,opc,Edaravone,test,,0.0505,,0.0505,3,0.0,,0.0
+MS122,opc,Edaravone,test,,-0.0957,,0.0591,3,0.0,,0.129
+MS176,opc,Edaravone,test,,-0.2234,,0.0,3,0.1615,,0.1458
+MS121,opc,IFNG (negative ctrl),negative,,0.0369,,-0.0631,3,0.0,,-0.0833
+MS122,opc,IFNG (negative ctrl),negative,,-0.0952,,0.0,3,0.0799,,0.0594
+MS176,opc,IFNG (negative ctrl),negative,,-0.2706,,0.0,3,0.0769,,0.2063
+MS121,opc,Liproxstatin-1,test,,0.1006,,0.1932,3,0.0,,0.0771
+MS122,opc,Liproxstatin-1,test,,-0.1547,,0.0,3,0.0,,0.129
+MS176,opc,Liproxstatin-1,test,,0.1547,,0.0785,3,0.0,,-0.0635
+MS121,opc,Sucrose (inert decoy),decoy,,0.0,,0.0,3,0.0,,0.0
+MS122,opc,Sucrose (inert decoy),decoy,,0.0718,,0.0718,3,0.0,,0.0
+MS176,opc,Sucrose (inert decoy),decoy,,-0.0413,,0.0,3,0.1376,,0.0
+MS121,opc,Vehicle (0.1% DMSO),decoy,,0.0131,,0.013,3,-0.0004,,0.0
+MS122,opc,Vehicle (0.1% DMSO),decoy,,-0.208,,-0.0747,3,-0.0718,,0.129
+MS176,opc,Vehicle (0.1% DMSO),decoy,,-0.1222,,0.0039,3,0.0,,0.1052

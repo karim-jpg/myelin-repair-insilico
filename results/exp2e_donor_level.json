@@ -1,0 +1,616 @@
+{
+  "config": {
+    "max_cells_per_donor": 60,
+    "seeds": [
+      0,
+      1,
+      2
+    ],
+    "n_null": 500,
+    "model": "google/cellgemma-e4b",
+    "normalisation": "CP10K",
+    "cell_sampling": "random per donor (seeded)",
+    "donor_regex": "^(MS\\d+)"
+  },
+  "groups": {
+    "microglia": {
+      "n_ms_donors_used": 4,
+      "n_ctr_donors_in_baseline": 2,
+      "decoy_range_of_donor_means": [
+        0.0464,
+        0.0962
+      ],
+      "perturbations": {
+        "Vehicle (0.1% DMSO)": {
+          "role": "decoy",
+          "n_donors": 4,
+          "mean": 0.0464,
+          "ci95": 1.0017,
+          "donor_values": {
+            "MS121": 0.1282,
+            "MS122": -0.7929,
+            "MS176": 0.1159,
+            "MS242": 0.7343
+          },
+          "components_mean": {
+            "debris_clearance": 0.2534,
+            "pro_inflam": 0.1664,
+            "anti_ferroptosis": -0.0182
+          },
+          "n_donors_positive": 3,
+          "seed_sd_within_donor": 0.5606,
+          "panel_null_mean": 0.0002,
+          "panel_null_sd": 0.2359,
+          "panel_null_p_two_sided": 0.8184
+        },
+        "Sucrose (inert decoy)": {
+          "role": "decoy",
+          "n_donors": 4,
+          "mean": 0.0962,
+          "ci95": 1.2703,
+          "donor_values": {
+            "MS121": -0.6522,
+            "MS122": -0.0887,
+            "MS176": -0.1014,
+            "MS242": 1.2273
+          },
+          "components_mean": {
+            "debris_clearance": 0.2701,
+            "pro_inflam": 0.1348,
+            "anti_ferroptosis": -0.0301
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.7463,
+          "panel_null_mean": -0.0017,
+          "panel_null_sd": 0.2592,
+          "panel_null_p_two_sided": 0.6287
+        },
+        "IFNG (negative ctrl)": {
+          "role": "negative",
+          "n_donors": 4,
+          "mean": 0.1127,
+          "ci95": 0.3895,
+          "donor_values": {
+            "MS121": 0.0966,
+            "MS122": 0.3206,
+            "MS176": -0.226,
+            "MS242": 0.2596
+          },
+          "components_mean": {
+            "debris_clearance": -0.0516,
+            "pro_inflam": -0.1527,
+            "anti_ferroptosis": -0.0472
+          },
+          "n_donors_positive": 3,
+          "seed_sd_within_donor": 0.2654,
+          "panel_null_mean": -0.007,
+          "panel_null_sd": 0.2801,
+          "panel_null_p_two_sided": 0.5988
+        },
+        "GW3965 (LXR positive ctrl)": {
+          "role": "positive",
+          "n_donors": 4,
+          "mean": 0.7615,
+          "ci95": 0.7779,
+          "donor_values": {
+            "MS121": 0.287,
+            "MS122": 0.3978,
+            "MS176": 1.1152,
+            "MS242": 1.2459
+          },
+          "components_mean": {
+            "debris_clearance": 0.4993,
+            "pro_inflam": -0.2294,
+            "anti_ferroptosis": -0.033
+          },
+          "n_donors_positive": 4,
+          "seed_sd_within_donor": 0.703,
+          "panel_null_mean": 0.0005,
+          "panel_null_sd": 0.2455,
+          "panel_null_p_two_sided": 0.012
+        },
+        "LXR-623 (BBB+ LXRb)": {
+          "role": "test",
+          "n_donors": 4,
+          "mean": 0.5846,
+          "ci95": 0.6554,
+          "donor_values": {
+            "MS121": 0.5057,
+            "MS122": 0.7591,
+            "MS176": 1.0204,
+            "MS242": 0.0532
+          },
+          "components_mean": {
+            "debris_clearance": 0.0568,
+            "pro_inflam": -0.4398,
+            "anti_ferroptosis": 0.0
+          },
+          "n_donors_positive": 4,
+          "seed_sd_within_donor": 0.4381,
+          "panel_null_mean": 0.0092,
+          "panel_null_sd": 0.2477,
+          "panel_null_p_two_sided": 0.0399
+        },
+        "Edaravone": {
+          "role": "test",
+          "n_donors": 4,
+          "mean": 0.9879,
+          "ci95": 0.5786,
+          "donor_values": {
+            "MS121": 0.798,
+            "MS122": 1.439,
+            "MS176": 0.6093,
+            "MS242": 1.1053
+          },
+          "components_mean": {
+            "debris_clearance": 0.5256,
+            "pro_inflam": -0.4017,
+            "anti_ferroptosis": -0.0495
+          },
+          "n_donors_positive": 4,
+          "seed_sd_within_donor": 0.699,
+          "panel_null_mean": -0.0092,
+          "panel_null_sd": 0.2738,
+          "panel_null_p_two_sided": 0.006
+        },
+        "Liproxstatin-1": {
+          "role": "test",
+          "n_donors": 4,
+          "mean": 0.7209,
+          "ci95": 1.0413,
+          "donor_values": {
+            "MS121": 0.9788,
+            "MS122": 1.2142,
+            "MS176": -0.2434,
+            "MS242": 0.934
+          },
+          "components_mean": {
+            "debris_clearance": 0.6191,
+            "pro_inflam": -0.0902,
+            "anti_ferroptosis": -0.016
+          },
+          "n_donors_positive": 3,
+          "seed_sd_within_donor": 0.4219,
+          "panel_null_mean": -0.0047,
+          "panel_null_sd": 0.2841,
+          "panel_null_p_two_sided": 0.0299
+        },
+        "Combo: LXR-623 + Liproxstatin-1": {
+          "role": "test",
+          "n_donors": 4,
+          "mean": 1.5255,
+          "ci95": 1.0474,
+          "donor_values": {
+            "MS121": 0.8836,
+            "MS122": 1.6868,
+            "MS176": 2.3768,
+            "MS242": 1.1548
+          },
+          "components_mean": {
+            "debris_clearance": 0.9934,
+            "pro_inflam": -0.4481,
+            "anti_ferroptosis": -0.0141
+          },
+          "n_donors_positive": 4,
+          "seed_sd_within_donor": 0.3122,
+          "panel_null_mean": 0.0017,
+          "panel_null_sd": 0.2915,
+          "panel_null_p_two_sided": 0.002
+        }
+      },
+      "paired_contrasts": [
+        {
+          "a": "Sucrose (inert decoy)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.0498,
+          "ci95": 1.0811,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.7804,
+            "MS122": 0.7042,
+            "MS176": -0.2173,
+            "MS242": 0.4929
+          }
+        },
+        {
+          "a": "IFNG (negative ctrl)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.0663,
+          "ci95": 1.1493,
+          "n_donors_positive": 1,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.0316,
+            "MS122": 1.1135,
+            "MS176": -0.342,
+            "MS242": -0.4747
+          }
+        },
+        {
+          "a": "GW3965 (LXR positive ctrl)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.7151,
+          "ci95": 0.745,
+          "n_donors_positive": 4,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.1588,
+            "MS122": 1.1907,
+            "MS176": 0.9992,
+            "MS242": 0.5116
+          }
+        },
+        {
+          "a": "LXR-623 (BBB+ LXRb)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.5382,
+          "ci95": 1.5022,
+          "n_donors_positive": 3,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.3774,
+            "MS122": 1.5519,
+            "MS176": 0.9045,
+            "MS242": -0.6811
+          }
+        },
+        {
+          "a": "Edaravone",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.9415,
+          "ci95": 1.3826,
+          "n_donors_positive": 4,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.6697,
+            "MS122": 2.2319,
+            "MS176": 0.4934,
+            "MS242": 0.3709
+          }
+        },
+        {
+          "a": "Liproxstatin-1",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 0.6745,
+          "ci95": 1.6175,
+          "n_donors_positive": 3,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.8506,
+            "MS122": 2.0071,
+            "MS176": -0.3593,
+            "MS242": 0.1997
+          }
+        },
+        {
+          "a": "Combo: LXR-623 + Liproxstatin-1",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 4,
+          "mean_diff": 1.4791,
+          "ci95": 1.6577,
+          "n_donors_positive": 4,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.7553,
+            "MS122": 2.4797,
+            "MS176": 2.2608,
+            "MS242": 0.4205
+          }
+        },
+        {
+          "a": "Combo: LXR-623 + Liproxstatin-1",
+          "b": "LXR-623 (BBB+ LXRb)",
+          "n_donors": 4,
+          "mean_diff": 0.9409,
+          "ci95": 0.6595,
+          "n_donors_positive": 4,
+          "ci_excludes_0": true,
+          "per_donor_diff": {
+            "MS121": 0.3779,
+            "MS122": 0.9277,
+            "MS176": 1.3563,
+            "MS242": 1.1016
+          }
+        },
+        {
+          "a": "Combo: LXR-623 + Liproxstatin-1",
+          "b": "Liproxstatin-1",
+          "n_donors": 4,
+          "mean_diff": 0.8046,
+          "ci95": 1.9609,
+          "n_donors_positive": 3,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.0952,
+            "MS122": 0.4726,
+            "MS176": 2.6201,
+            "MS242": 0.2208
+          }
+        },
+        {
+          "a": "Combo: LXR-623 + Liproxstatin-1",
+          "b": "Edaravone",
+          "n_donors": 4,
+          "mean_diff": 0.5376,
+          "ci95": 1.3117,
+          "n_donors_positive": 4,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.0856,
+            "MS122": 0.2477,
+            "MS176": 1.7674,
+            "MS242": 0.0495
+          }
+        },
+        {
+          "a": "LXR-623 (BBB+ LXRb)",
+          "b": "GW3965 (LXR positive ctrl)",
+          "n_donors": 4,
+          "mean_diff": -0.1769,
+          "ci95": 1.1193,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.2186,
+            "MS122": 0.3613,
+            "MS176": -0.0947,
+            "MS242": -1.1927
+          }
+        }
+      ],
+      "lxr_target_hit_rate": {
+        "Vehicle (0.1% DMSO)": 0.0,
+        "Sucrose (inert decoy)": 0.0,
+        "IFNG (negative ctrl)": 0.0,
+        "GW3965 (LXR positive ctrl)": 0.0,
+        "LXR-623 (BBB+ LXRb)": 0.0,
+        "Edaravone": 0.0,
+        "Liproxstatin-1": 0.0,
+        "Combo: LXR-623 + Liproxstatin-1": 0.0
+      }
+    },
+    "opc": {
+      "n_ms_donors_used": 3,
+      "n_ctr_donors_in_baseline": 5,
+      "decoy_range_of_donor_means": [
+        -0.1057,
+        0.0102
+      ],
+      "perturbations": {
+        "Vehicle (0.1% DMSO)": {
+          "role": "decoy",
+          "n_donors": 3,
+          "mean": -0.1057,
+          "ci95": 0.2769,
+          "donor_values": {
+            "MS121": 0.0131,
+            "MS122": -0.208,
+            "MS176": -0.1222
+          },
+          "components_mean": {
+            "myelination": -0.0193,
+            "pyroptosis_inflam": 0.078,
+            "ox_stress": -0.0241
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.2167,
+          "panel_null_mean": 0.0069,
+          "panel_null_sd": 0.2055,
+          "panel_null_p_two_sided": 0.503
+        },
+        "Sucrose (inert decoy)": {
+          "role": "decoy",
+          "n_donors": 3,
+          "mean": 0.0102,
+          "ci95": 0.1421,
+          "donor_values": {
+            "MS121": 0.0,
+            "MS122": 0.0718,
+            "MS176": -0.0413
+          },
+          "components_mean": {
+            "myelination": 0.0239,
+            "pyroptosis_inflam": 0.0,
+            "ox_stress": 0.0459
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.0538,
+          "panel_null_mean": -0.0132,
+          "panel_null_sd": 0.1784,
+          "panel_null_p_two_sided": 0.9601
+        },
+        "IFNG (negative ctrl)": {
+          "role": "negative",
+          "n_donors": 3,
+          "mean": -0.1096,
+          "ci95": 0.3833,
+          "donor_values": {
+            "MS121": 0.0369,
+            "MS122": -0.0952,
+            "MS176": -0.2706
+          },
+          "components_mean": {
+            "myelination": -0.021,
+            "pyroptosis_inflam": 0.0608,
+            "ox_stress": 0.0523
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.2275,
+          "panel_null_mean": -0.013,
+          "panel_null_sd": 0.1747,
+          "panel_null_p_two_sided": 0.485
+        },
+        "Clemastine (OPC positive ctrl)": {
+          "role": "positive",
+          "n_donors": 3,
+          "mean": -0.2377,
+          "ci95": 0.7348,
+          "donor_values": {
+            "MS121": -0.5149,
+            "MS122": 0.0737,
+            "MS176": -0.272
+          },
+          "components_mean": {
+            "myelination": 0.0246,
+            "pyroptosis_inflam": 0.1268,
+            "ox_stress": 0.3671
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.206,
+          "panel_null_mean": -0.0158,
+          "panel_null_sd": 0.1708,
+          "panel_null_p_two_sided": 0.1257
+        },
+        "Edaravone": {
+          "role": "test",
+          "n_donors": 3,
+          "mean": -0.0895,
+          "ci95": 0.3406,
+          "donor_values": {
+            "MS121": 0.0505,
+            "MS122": -0.0957,
+            "MS176": -0.2234
+          },
+          "components_mean": {
+            "myelination": 0.0365,
+            "pyroptosis_inflam": 0.0916,
+            "ox_stress": 0.0538
+          },
+          "n_donors_positive": 1,
+          "seed_sd_within_donor": 0.2481,
+          "panel_null_mean": -0.0167,
+          "panel_null_sd": 0.1627,
+          "panel_null_p_two_sided": 0.5589
+        },
+        "Liproxstatin-1": {
+          "role": "test",
+          "n_donors": 3,
+          "mean": 0.0335,
+          "ci95": 0.4106,
+          "donor_values": {
+            "MS121": 0.1006,
+            "MS122": -0.1547,
+            "MS176": 0.1547
+          },
+          "components_mean": {
+            "myelination": 0.0906,
+            "pyroptosis_inflam": 0.0475,
+            "ox_stress": 0.0
+          },
+          "n_donors_positive": 2,
+          "seed_sd_within_donor": 0.181,
+          "panel_null_mean": -0.0221,
+          "panel_null_sd": 0.1988,
+          "panel_null_p_two_sided": 0.8044
+        }
+      },
+      "paired_contrasts": [
+        {
+          "a": "Sucrose (inert decoy)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 3,
+          "mean_diff": 0.1159,
+          "ci95": 0.3714,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.0131,
+            "MS122": 0.2797,
+            "MS176": 0.081
+          }
+        },
+        {
+          "a": "IFNG (negative ctrl)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 3,
+          "mean_diff": -0.0039,
+          "ci95": 0.3298,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.0238,
+            "MS122": 0.1127,
+            "MS176": -0.1484
+          }
+        },
+        {
+          "a": "Clemastine (OPC positive ctrl)",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 3,
+          "mean_diff": -0.132,
+          "ci95": 1.0064,
+          "n_donors_positive": 1,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.528,
+            "MS122": 0.2816,
+            "MS176": -0.1498
+          }
+        },
+        {
+          "a": "Edaravone",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 3,
+          "mean_diff": 0.0162,
+          "ci95": 0.2691,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.0374,
+            "MS122": 0.1123,
+            "MS176": -0.1012
+          }
+        },
+        {
+          "a": "Liproxstatin-1",
+          "b": "Vehicle (0.1% DMSO)",
+          "n_donors": 3,
+          "mean_diff": 0.1392,
+          "ci95": 0.2993,
+          "n_donors_positive": 3,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.0875,
+            "MS122": 0.0532,
+            "MS176": 0.2769
+          }
+        },
+        {
+          "a": "Edaravone",
+          "b": "Liproxstatin-1",
+          "n_donors": 3,
+          "mean_diff": -0.1231,
+          "ci95": 0.5653,
+          "n_donors_positive": 1,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": -0.0501,
+            "MS122": 0.0591,
+            "MS176": -0.3781
+          }
+        },
+        {
+          "a": "Edaravone",
+          "b": "Clemastine (OPC positive ctrl)",
+          "n_donors": 3,
+          "mean_diff": 0.1482,
+          "ci95": 0.9375,
+          "n_donors_positive": 2,
+          "ci_excludes_0": false,
+          "per_donor_diff": {
+            "MS121": 0.5654,
+            "MS122": -0.1694,
+            "MS176": 0.0486
+          }
+        }
+      ]
+    }
+  }
+}
