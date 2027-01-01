@@ -1,0 +1,19 @@
+Cc1nc2ccccc2n1CC1=NC2(CCCC2)C(=O)N1	Liproxstatin-1
+CC1=NN(c2ccccc2)C(=O)C1	Edaravone
+CNC(=O)COc1c(C)cc(Cc2cccc(C(C)C)c2O)cc1C	Sob-AM2
+CCOC(=O)c1ccc(NCc2ccccc2)c(N)c1	Ferrostatin-1
+Nc1ccncc1	Dalfampridine (4-AP)
+Cc1cc(Cc2cccc(C(C)C)c2O)cc(C)c1OCC(=O)O	Sobetirome
+C=C(c1ccc(C(=O)O)cc1)c1ccc2c(c1)C(C)(C)CCC2(C)C	Bexarotene
+O=C(Nc1ccc(C(F)(F)F)c(Cl)c1)c1ccc(OCCN2CCCC2)cc1	LXR-623
+Cc1ccc2c(c1)[C@]13CCCC[C@H]1[C@H](C2)N(C)CC3	Dimemorfan
+Cc1c(-c2cccc(Cl)c2)nn(C)c1C(=O)N1CCN(c2ccc(C(F)(F)F)cn2)CC1	JNJ-54175446
+CN1CCC[C@H]1CCO[C@](C)(c1ccccc1)c1ccc(Cl)cc1	Clemastine
+O=S(=O)(c1ccccc1)N(CC(F)(F)F)c1ccc(C(O)(C(F)(F)F)C(F)(F)F)cc1	T0901317
+CCCCC/C=C\C/C=C\CCCCCCCC(=O)O	Linoleic acid (ref.)
+[2H]C([2H])(/C=C\CCCCC)/C=C\CCCCCCCC(=O)O	D2-Linoleic acid (D-PUFA)
+Clc1ccccc1C(c1ccccc1)(c1ccccc1)n1ccnc1	Clotrimazole
+CCC(CC)N(Cc1cccc(C(F)(F)F)c1)CC1(c2ccccc2)CCN(CC(=O)O)CC1	GW3965
+Clc1ccc(COC(Cn2ccnc2)c2ccc(Cl)cc2Cl)c(Cl)c1	Miconazole
+CN(C)C(=N)NC(=N)N	Metformin
+C=CC(=O)N1CCC[C@H](n2[nH]c3c(Nc4ccc(Oc5ccccc5)cc4)nccc3c2=O)C1	Tolebrutinib
