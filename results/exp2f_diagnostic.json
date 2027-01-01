@@ -1,0 +1,671 @@
+{
+  "list_length_and_canonical_targets": {
+    "Combo (drug names blinded)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 59.9,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Combo (names only)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Combo: LXR-623 + Liproxstatin-1": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 59.8,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "Edaravone": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "Edaravone (blinded)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    },
+    "Edaravone (names only)": {
+      "n_runs": 12,
+      "mean_n_up": 63.2,
+      "mean_n_down": 56.7,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "GW3965 (LXR positive ctrl)": {
+      "n_runs": 12,
+      "mean_n_up": 64.6,
+      "mean_n_down": 55.3,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "Glucose decoy (length-matched)": {
+      "n_runs": 12,
+      "mean_n_up": 63.3,
+      "mean_n_down": 56.7,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.0
+    },
+    "IFNG (negative ctrl)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 60.0,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    },
+    "LXR-623 (BBB+ LXRb)": {
+      "n_runs": 12,
+      "mean_n_up": 59.8,
+      "mean_n_down": 59.8,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "Liproxstatin-1": {
+      "n_runs": 12,
+      "mean_n_up": 60.8,
+      "mean_n_down": 59.2,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "Sucrose (inert decoy)": {
+      "n_runs": 12,
+      "mean_n_up": 60.8,
+      "mean_n_down": 59.1,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.167
+    },
+    "Vehicle (0.1% DMSO)": {
+      "n_runs": 12,
+      "mean_n_up": 60.0,
+      "mean_n_down": 59.8,
+      "ABCA1_up": 0.0,
+      "ABCA1_down": 0.0,
+      "ABCG1_up": 0.0,
+      "ABCG1_down": 0.0,
+      "APOE_up": 0.0,
+      "APOE_down": 0.083
+    }
+  },
+  "composite_drivers_vs_vehicle": {
+    "Combo: LXR-623 + Liproxstatin-1": [
+      [
+        "TYROBP",
+        0.7071
+      ],
+      [
+        "IL18",
+        0.4154
+      ],
+      [
+        "HLA-DRA",
+        0.1347
+      ],
+      [
+        "CD74",
+        0.0966
+      ],
+      [
+        "GBP1",
+        0.0477
+      ],
+      [
+        "CCL3",
+        0.0231
+      ],
+      [
+        "CCL4",
+        0.0189
+      ],
+      [
+        "IL1B",
+        0.0184
+      ],
+      [
+        "APOE",
+        0.0162
+      ],
+      [
+        "MSR1",
+        0.0148
+      ]
+    ],
+    "Edaravone": [
+      [
+        "TYROBP",
+        0.4284
+      ],
+      [
+        "HLA-DRA",
+        0.1531
+      ],
+      [
+        "NFKBIA",
+        0.1337
+      ],
+      [
+        "CD74",
+        0.0966
+      ],
+      [
+        "IL18",
+        0.0771
+      ],
+      [
+        "NLRP3",
+        0.0531
+      ],
+      [
+        "GBP1",
+        0.0477
+      ],
+      [
+        "CCL3",
+        0.0231
+      ],
+      [
+        "IL1B",
+        0.0227
+      ],
+      [
+        "NOS2",
+        0.0221
+      ]
+    ],
+    "Combo (drug names blinded)": [
+      [
+        "TYROBP",
+        0.5044
+      ],
+      [
+        "IL18",
+        0.3324
+      ],
+      [
+        "HLA-DRA",
+        0.1092
+      ],
+      [
+        "CD74",
+        0.0583
+      ],
+      [
+        "GBP1",
+        0.0477
+      ],
+      [
+        "NLRP3",
+        0.0235
+      ],
+      [
+        "CCL3",
+        0.0231
+      ],
+      [
+        "CASP1",
+        0.0228
+      ],
+      [
+        "APOE",
+        0.0162
+      ],
+      [
+        "MSR1",
+        0.0148
+      ]
+    ],
+    "Combo (names only)": [
+      [
+        "IL18",
+        0.4788
+      ],
+      [
+        "TYROBP",
+        0.1937
+      ],
+      [
+        "HLA-DRA",
+        0.1327
+      ],
+      [
+        "CD74",
+        0.0966
+      ],
+      [
+        "NFKBIA",
+        0.0738
+      ],
+      [
+        "GBP1",
+        0.0477
+      ],
+      [
+        "CCL3",
+        0.0231
+      ],
+      [
+        "APOE",
+        0.0162
+      ],
+      [
+        "FTH1",
+        0.0009
+      ],
+      [
+        "TREM2",
+        0.0
+      ]
+    ],
+    "Glucose decoy (length-matched)": [
+      [
+        "TYROBP",
+        0.3676
+      ],
+      [
+        "NFKBIA",
+        0.1426
+      ],
+      [
+        "HLA-DRA",
+        0.1318
+      ],
+      [
+        "CD74",
+        0.0764
+      ],
+      [
+        "IL18",
+        0.0649
+      ],
+      [
+        "GBP1",
+        0.0324
+      ],
+      [
+        "CCL3",
+        0.0231
+      ],
+      [
+        "APOE",
+        0.0162
+      ],
+      [
+        "MSR1",
+        0.0148
+      ],
+      [
+        "FTH1",
+        0.0073
+      ]
+    ]
+  },
+  "top_up_genes_first40": {
+    "Combo: LXR-623 + Liproxstatin-1": [
+      [
+        "TYROBP",
+        12
+      ],
+      [
+        "S100A9",
+        12
+      ],
+      [
+        "IFITM2",
+        12
+      ],
+      [
+        "S100A8",
+        12
+      ],
+      [
+        "RPL26",
+        12
+      ],
+      [
+        "NKG7",
+        11
+      ],
+      [
+        "FCER1G",
+        11
+      ],
+      [
+        "AIF1",
+        11
+      ],
+      [
+        "RPS15A",
+        11
+      ],
+      [
+        "RPLP1",
+        11
+      ],
+      [
+        "RPS25",
+        11
+      ],
+      [
+        "RPS24",
+        11
+      ],
+      [
+        "TMSB4X",
+        10
+      ],
+      [
+        "S100A4",
+        10
+      ],
+      [
+        "GZMA",
+        10
+      ]
+    ],
+    "Edaravone": [
+      [
+        "S100A9",
+        12
+      ],
+      [
+        "RPL26",
+        12
+      ],
+      [
+        "RPS15A",
+        12
+      ],
+      [
+        "RPL37",
+        12
+      ],
+      [
+        "RPS24",
+        12
+      ],
+      [
+        "RPS23",
+        12
+      ],
+      [
+        "RPS25",
+        12
+      ],
+      [
+        "S100A4",
+        11
+      ],
+      [
+        "NKG7",
+        11
+      ],
+      [
+        "RPLP1",
+        11
+      ],
+      [
+        "TYROBP",
+        10
+      ],
+      [
+        "TMSB4X",
+        10
+      ],
+      [
+        "RPL39",
+        10
+      ],
+      [
+        "RPL21",
+        10
+      ],
+      [
+        "RPS17",
+        10
+      ]
+    ],
+    "Vehicle (0.1% DMSO)": [
+      [
+        "NKG7",
+        12
+      ],
+      [
+        "S100A9",
+        12
+      ],
+      [
+        "S100A8",
+        11
+      ],
+      [
+        "S100A4",
+        10
+      ],
+      [
+        "TMSB4X",
+        10
+      ],
+      [
+        "RPS25",
+        10
+      ],
+      [
+        "HLA-C",
+        9
+      ],
+      [
+        "CST7",
+        9
+      ],
+      [
+        "FGFBP2",
+        9
+      ],
+      [
+        "RPL26",
+        9
+      ],
+      [
+        "RPL39",
+        8
+      ],
+      [
+        "SH3BGRL3",
+        8
+      ],
+      [
+        "RPL41",
+        8
+      ],
+      [
+        "RPL37",
+        8
+      ],
+      [
+        "RPS24",
+        8
+      ]
+    ],
+    "Glucose decoy (length-matched)": [
+      [
+        "NKG7",
+        12
+      ],
+      [
+        "RPL26",
+        11
+      ],
+      [
+        "TYROBP",
+        10
+      ],
+      [
+        "AIF1",
+        10
+      ],
+      [
+        "IFITM2",
+        10
+      ],
+      [
+        "IFI30",
+        10
+      ],
+      [
+        "RPL39",
+        9
+      ],
+      [
+        "RPS15A",
+        9
+      ],
+      [
+        "RPL37",
+        9
+      ],
+      [
+        "RPS12",
+        9
+      ],
+      [
+        "RPLP1",
+        9
+      ],
+      [
+        "RPS24",
+        9
+      ],
+      [
+        "RPS25",
+        9
+      ],
+      [
+        "LST1",
+        9
+      ],
+      [
+        "S100A9",
+        9
+      ]
+    ],
+    "Combo (names only)": [
+      [
+        "S100A9",
+        12
+      ],
+      [
+        "S100A8",
+        12
+      ],
+      [
+        "RPL26",
+        12
+      ],
+      [
+        "NKG7",
+        11
+      ],
+      [
+        "RPLP1",
+        11
+      ],
+      [
+        "RPS24",
+        11
+      ],
+      [
+        "RPL37",
+        10
+      ],
+      [
+        "RPS15A",
+        10
+      ],
+      [
+        "RPS25",
+        10
+      ],
+      [
+        "PLAC8",
+        9
+      ],
+      [
+        "AIF1",
+        9
+      ],
+      [
+        "IFITM2",
+        9
+      ],
+      [
+        "COTL1",
+        9
+      ],
+      [
+        "RPS12",
+        9
+      ],
+      [
+        "RPL39",
+        9
+      ]
+    ]
+  }
+}

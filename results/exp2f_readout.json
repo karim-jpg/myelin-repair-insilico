@@ -1,0 +1,18 @@
+{
+  "combo_mean": 1.5255,
+  "retention": {
+    "Glucose decoy (length-matched)": 0.373,
+    "Combo (drug names blinded)": 0.686,
+    "Combo (names only)": 0.394,
+    "Edaravone (blinded)": 0.465,
+    "Edaravone (names only)": 0.432,
+    "Vehicle (0.1% DMSO)": 0.03,
+    "Sucrose (inert decoy)": 0.063,
+    "Edaravone (blinded) [vs Edaravone full]": 0.717,
+    "Edaravone (names only) [vs Edaravone full]": 0.667
+  },
+  "flags": [
+    "Blinded 0.69 >= 0.5 and names-only 0.39 < 0.5: effect is driven by description keywords."
+  ],
+  "rule_threshold": 0.5
+}
