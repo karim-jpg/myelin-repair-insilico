@@ -1,0 +1,202 @@
+{
+  "proto_sweep": [
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 30,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -58.67,
+      "peakB_mV": -63.68
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 30,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -58.23,
+      "peakB_mV": -63.44
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 30,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -57.11,
+      "peakB_mV": -62.8
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 60,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -52.89,
+      "peakB_mV": -62.48
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 60,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -51.41,
+      "peakB_mV": -61.96
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 60,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -47.1,
+      "peakB_mV": -60.39
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 100,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -46.39,
+      "peakB_mV": -61.21
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 100,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -43.34,
+      "peakB_mV": -60.26
+    },
+    {
+      "model": "CNS",
+      "d_ax_um": 4.0,
+      "L_int_um": 400.0,
+      "n_lam": 100,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -34.63,
+      "peakB_mV": -56.91
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 30,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -63.4,
+      "peakB_mV": -64.73
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 30,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -63.37,
+      "peakB_mV": -64.64
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 30,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -63.29,
+      "peakB_mV": -64.46
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 60,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -61.86,
+      "peakB_mV": -64.35
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 60,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -61.76,
+      "peakB_mV": -64.21
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 60,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -61.55,
+      "peakB_mV": -63.83
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 100,
+      "gna_scale": 0.5,
+      "cv_ms": 0.0,
+      "peakA_mV": -59.93,
+      "peakB_mV": -63.87
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 100,
+      "gna_scale": 1.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -59.68,
+      "peakB_mV": -63.66
+    },
+    {
+      "model": "PNS",
+      "d_ax_um": 8.0,
+      "L_int_um": 800.0,
+      "n_lam": 100,
+      "gna_scale": 2.0,
+      "cv_ms": 0.0,
+      "peakA_mV": -59.03,
+      "peakB_mV": -63.08
+    }
+  ],
+  "hines_vs_neuron": [
+    {
+      "model": "CNS (Exp 1 matched)",
+      "hines_cv_ms": 22.621,
+      "neuron_cv_ms": 38.395,
+      "pct_diff": 69.73,
+      "peakA_mV": 36.24,
+      "peakB_mV": 37.47
+    },
+    {
+      "model": "PNS (Exp 1 matched)",
+      "hines_cv_ms": 39.184,
+      "neuron_cv_ms": 65.215,
+      "pct_diff": 66.43,
+      "peakA_mV": 32.59,
+      "peakB_mV": 37.28
+    }
+  ]
+}

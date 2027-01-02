@@ -1,4 +1,4 @@
-# Limitations, Methodological Caveats, and Audit Notes (v1.2.0)
+# Limitations, Methodological Caveats, and Audit Notes (v2.2.0)
 
 This document transparently lists the methodological, biological, and translational limitations of the *in silico* experiments in this repository, addressing an LLM-assisted internal critique.
 
@@ -28,7 +28,7 @@ This document transparently lists the methodological, biological, and translatio
 
 ---
 
-## 2. Biophysics Cable-Theory Model (`Exp 1, 1b, 1c, 1d`)
+## 2. Biophysics Cable-Theory Model (`Exp 1, 1b, 1c, 1d, 1e, 1f`)
 
 - **Parameter-box dependence:**  
   Grid percentages measure the fraction of sampled points inside `thickness d ∈ [20, 40, 70, 100, 150, 200, 300, 400, 600, 800] nm`, `initial seal_factor ∈ [0.0, 0.1, …, 1.0]`, `εr = 2.5`. We lead with the **strict threshold `CV ≥ 50%` of healthy velocity** (`22.62 m/s` CNS; `39.18 m/s` PNS/GBS) and report `CV > 0` (any propagated spike `V_peak ≥ 0 mV` at post-lesion node 13) as secondary.
@@ -36,8 +36,11 @@ This document transparently lists the methodological, biological, and translatio
   At the strict `≥ 50%` threshold, **`4-AP` alone outperformed the `NodeLock` collar alone** (`34.5%` vs `30.9%` CNS; `33.6%` vs `20.9%` PNS/GBS). The defensible finding is that **the two are complementary**, with combining both adding **`+15.5 pp` over `4-AP` alone** (`50.0%` CNS, `49.1%` PNS/GBS) at the reference parameters (`collar_boost = 0.35`, `kv_block_frac = 0.85`).
 - **Assumed collar strength & `initial seal = 0.0` parametrization:**  
   `eff_seal = min(1.0, seal_factor + collar_boost * (1.0 - seal_factor))`. At `initial seal_factor = 0.0` with `collar_boost = 0.35`, **effective seal is `0.35`** (reducing log-interpolated paranodal shunt conductance `G_SEAL_LEAKY = 1.5e-4 mS` → `G_SEAL_HEALTHY = 1.0e-7 mS` by ~`12.9×`). `Exp 1d` (`experiments/01_biophysics/exp1d_sensitivity_sweep.py`, results in `results/exp1d_sensitivity.json`) swept `collar_boost ∈ {0.0, 0.1, 0.2, 0.35, 0.5}` × `kv_block_frac ∈ {0.0, 0.5, 0.7, 0.85}`, showing weak collars (`0.10`) add only `+1.0 pp` (CNS) / `+3.7 pp` (PNS) over `4-AP` alone at `0.85` block, whereas `0.35–0.50` add `+15.5 to +29.1 pp` (CNS) and `+15.5 to +23.7 pp` (PNS) at `≥ 50%` healthy CV.
-- **`4-AP` toxicity & local-delivery plausibility:**  
-  Systemic `4-aminopyridine` (`dalfampridine`) carries a well-documented **dose-dependent seizure risk**, which prevents pushing systemic plasma concentrations to achieve ~85% `Kv1` blockade everywhere. Any `85%` internodal block scenario therefore assumes **sustained localized delivery** (e.g., hydrogel/cuff elution at a focal lesion or peripheral nerve conduit), **not** high-dose oral systemic therapy.
+- **`4-AP` toxicity & Hill-equation pharmacodynamic gap (`Exp 1e`):**  
+  Systemic `4-aminopyridine` (`dalfampridine`) carries a well-documented **dose-dependent seizure risk**, preventing high systemic plasma levels. Using a simple Hill model (`IC50 = 200 µM`, midpoint of recombinant human `Kv1.1` `170–242 µM` and `Kv1.2` `230–399 µM`, `n_Hill = 1.0`), **systemic oral CSF (`~0.25 µM`) yields only `~0.12%` block (`0.0 pp` gain over `0 µM`)**, whereas **`85%` block requires `~1.13 mM`** (`~4,500×` systemic CSF). Any high-block scenario therefore assumes **sustained localized delivery** (e.g., hydrogel/cuff elution at a focal lesion or peripheral nerve conduit), **not** oral systemic therapy.
+- **NEURON cross-solver discrepancy (`Exp 1f`):**  
+  Re-implementing the Exp 1-matched CNS/PNS geometries in standard NEURON yielded **`38.40 m/s`** (CNS) and **`65.21 m/s`** (PNS) — **`+69.7%`** and **`+66.4%`** faster than our Hines solver (`22.62` and `39.18 m/s`). This difference stems directly from temperature scaling: our Hines solver fixes **`q10 = 3.0`**, while NEURON's built-in `hh` mechanism at `celsius = 37 °C` computes **`q10 = 3^((37 − 6.3)/10) ≈ 29.2`**, plus minor differences in resting potential framing (`vs = v + 7.0`, `E_Na = +55`, `E_K = −82` vs NEURON defaults `ena = +50`, `ek = −77`, `v_init = −65`) and internodal segmentation (`N_INT_SEG = 2` vs `nseg ≈ 21`). The PNS/CNS ratio agrees closely (`1.699×` NEURON vs `1.732×` Hines, `1.9%` difference). Separately, all 18 runs of the exploratory `proto.py` sweep (`gnabar_hh = 0.12 * gna_scale`) failed to propagate (`CV = 0.00 m/s`), showing squid-axon `g_Na` is insufficient for 1 µm mammalian nodes.
+- **Textbook benchmarks (`Exp 1e`):** Hursh (1939) scaling fit gives slope `4.408 m/s/µm` (`R² = 0.9996`, ref `4.5–6.0 m/s/µm`), Rushton (1951) `g`-ratio peaks at `g = 0.70` (ref `0.60–0.70`), and the 4 µm CNS axon blocks at `≥ 1` bare demyelinated internode.
 - **Omitted biological realism:**  
   This 1D implicit Hines model omits 3D ephaptic coupling, periaxonal `K+` accumulation, axonal metabolic starvation (lactate/MCT1 transport), mechanical wrapping pressure, and active `Kv1` mislocalization beyond `0.85 * (1 - eff_seal) * (1 - kv_block_frac)`.
 

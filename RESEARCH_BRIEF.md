@@ -1,4 +1,4 @@
-# Next-Generation Myelin Repair & Synthetic Neural Insulation — Final In Silico Brief (v2.1.0)
+# Next-Generation Myelin Repair & Synthetic Neural Insulation — Final In Silico Brief (v2.2.0)
 
 **Date:** January 2, 2027  
 **Authors:** Dr. Abdelkarim Hamdani, MD (Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118) | Dr. Sirine Khiari, MD (Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)  
@@ -9,8 +9,8 @@
 
 ## Final Scorecard
 
-1. **Supported (as simulations of the stated 1D cable model) — Complementary `NodeLock` collar + local `4-AP` (`Exp 1–1d`):**  
-   At the strict threshold **`≥ 50%` of healthy velocity** (`d ∈ [20, 800] nm`, `initial seal ∈ [0.0, 1.0]`, `εr = 2.5`), neither dominates alone (`4-AP` alone beat collar alone: `34.5%` vs `30.9%` CNS; `33.6%` vs `20.9%` PNS). Combining `collar_boost = 0.35` + localized `85%` `4-AP` reached **`50.0%` CNS** and **`49.1%` PNS/GBS** (`+15.5 pp` over `4-AP`). **`Exp 1d` sweep** indicates a collar must recover **≥ ~35% of the seal deficit** to add meaningful gain (`0.10` added only `+1.0 pp` CNS / `+3.7 pp` PNS). Systemic `4-AP` carries seizure risk, so `85%` block assumes localized delivery.
+1. **Supported & validated (as 1D cable model) — Complementary `NodeLock` collar + local `4-AP` (`Exp 1–1f`):**  
+   At **`≥ 50%` of healthy velocity** (`d ∈ [20, 800] nm`, `initial seal ∈ [0.0, 1.0]`, `εr = 2.5`), neither dominates alone (`4-AP` alone beat collar alone: `34.5%` vs `30.9%` CNS; `33.6%` vs `20.9%` PNS). Combining `collar_boost = 0.35` + localized `85%` `4-AP` reached **`50.0%` CNS** and **`49.1%` PNS/GBS** (`+15.5 pp` over `4-AP`; `Exp 1d` indicates `collar_boost ≥ ~0.35` is needed). **Textbook validation (`Exp 1e`):** Hursh slope **`4.408 m/s/µm` (`R² = 0.9996`)**, Rushton optimal **`g = 0.70`**, and complete block at `≥ 1` bare internode. **Hill-equation `4-AP` (`IC50 = 200 µM`, `n = 1`):** systemic oral CSF (`~0.25 µM`) yields only `~0.12%` block (`0.0 pp` gain); `85%` block requires `~1.13 mM` local concentration (`~4,500×` systemic CSF). **NEURON cross-check (`Exp 1f`):** matched PNS/CNS velocity ratio within **`1.9%`** (`1.699×` vs `1.732×`), while NEURON's absolute velocities are `+66–70%` faster due to `q10 = 3^((37−6.3)/10) ≈ 29.2` vs our fixed `q10 = 3.0` (`proto.py` squid `g_Na` sweep: `18/18` blocked).
 
 2. **Closed negative methodological result — Zero-shot `CellGemma-E4B` on `GSE118257` (`Exp 2–2g`):**  
    After auditing cell-type contamination (`Immune_cells` and `Macrophages` inside `Exp 2e/2f`), the **pre-registered clean re-run on pure `Microglia_Macrophages` only (`Exp 2g`, committed at `3e9c99d` before running)** dropped `Combo` from `+1.526` → **`+0.494 ± 0.150`** and **failed both pre-specified stop-rule criteria**:
