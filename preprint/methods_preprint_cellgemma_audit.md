@@ -5,7 +5,7 @@ Dr. Abdelkarim Hamdani, MD — Independent Researcher (General Practitioner), Mo
 Dr. Sirine Khiari, MD — Independent Researcher (General Practitioner), Tunisia · ORCID: [0009-0008-0502-3021](https://orcid.org/0009-0008-0502-3021)
 
 **Date:** January 2, 2027  
-**Companion Repository & Code DOI:** [github.com/karim-jpg/myelin-repair-insilico](https://github.com/karim-jpg/myelin-repair-insilico) (`v2.2.0`) · Zenodo DOI: [10.5281/zenodo.25868023](https://doi.org/10.5281/zenodo.25868023)  
+**Companion Repository & Code DOI:** [github.com/karim-jpg/myelin-repair-insilico](https://github.com/karim-jpg/myelin-repair-insilico) (`v2.3.0`) · Software DOI: [10.5281/zenodo.25885092](https://doi.org/10.5281/zenodo.25885092) · Preprint DOI: [10.5281/zenodo.25887261](https://doi.org/10.5281/zenodo.25887261)  
 **Model & Dataset:** [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) (Apache 2.0) · NCBI GEO [`GSE118257`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118257) (Jäkel et al., *Nature* 2019; DOI: [10.1038/s41586-019-0903-2](https://doi.org/10.1038/s41586-019-0903-2))
 
 ---
@@ -128,7 +128,7 @@ The study concept and founding ideas, namely a synthetic "myelin tape", a degrad
 
 ## Data, Code Availability & Licenses
 
-- **Code, JSON outputs, and figures:** [github.com/karim-jpg/myelin-repair-insilico](https://github.com/karim-jpg/myelin-repair-insilico) (`v2.2.0`, MIT License) · Zenodo DOI: [10.5281/zenodo.25868023](https://doi.org/10.5281/zenodo.25868023).
+- **Code, JSON outputs, and figures:** [github.com/karim-jpg/myelin-repair-insilico](https://github.com/karim-jpg/myelin-repair-insilico) (`v2.3.0`, MIT License) · Software DOI: [10.5281/zenodo.25885092](https://doi.org/10.5281/zenodo.25885092) · Preprint DOI: [10.5281/zenodo.25887261](https://doi.org/10.5281/zenodo.25887261).
 - **Primary dataset:** NCBI GEO [`GSE118257`](https://www.ncbi.nlm.nih.gov/geo/query/acc.cgi?acc=GSE118257) (Jäkel et al., *Nature* 2019).
 - **Model weights:** [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) (**Apache 2.0**; not covered by the repository MIT license).
 

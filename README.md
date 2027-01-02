@@ -1,7 +1,7 @@
 # In Silico Myelin Repair & Synthetic Neural Insulation
 
-[![Software DOI (v2.2.0)](https://zenodo.org/badge/DOI/10.5281/zenodo.25884722.svg)](https://doi.org/10.5281/zenodo.25884722)
-[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885478.svg)](https://doi.org/10.5281/zenodo.25885478)
+[![Software DOI (v2.3.0)](https://zenodo.org/badge/DOI/10.5281/zenodo.25885092.svg)](https://doi.org/10.5281/zenodo.25885092)
+[![Preprint DOI (v3)](https://zenodo.org/badge/DOI/10.5281/zenodo.25887261.svg)](https://doi.org/10.5281/zenodo.25887261)
 **Authors:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118)  
 **Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)
 
@@ -115,7 +115,7 @@ The study concept and founding ideas, namely a synthetic "myelin tape", a degrad
 
 ## Methods Preprint
 
-A concise 4-page cautionary methods preprint documenting the `Exp 2f`–`2g` prompt-keyword ablations, decoy sensitivity, and `GSE118257` cell-type audit is available on Zenodo (**DOI: [`10.5281/zenodo.25885478`](https://doi.org/10.5281/zenodo.25885478)**) and in this repository: [`preprint/methods_preprint_cellgemma_audit.pdf`](preprint/methods_preprint_cellgemma_audit.pdf) · [Markdown source](preprint/methods_preprint_cellgemma_audit.md).
+A concise 4-page cautionary methods preprint documenting the `Exp 2f`–`2g` prompt-keyword ablations, decoy sensitivity, and `GSE118257` cell-type audit is available on Zenodo (**DOI: [`10.5281/zenodo.25887261`](https://doi.org/10.5281/zenodo.25887261)**, v3) and in this repository: [`preprint/methods_preprint_cellgemma_audit.pdf`](preprint/methods_preprint_cellgemma_audit.pdf) · [Markdown source](preprint/methods_preprint_cellgemma_audit.md).
 
 ## Citation
 
