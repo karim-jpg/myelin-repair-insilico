@@ -1,6 +1,7 @@
 # In Silico Myelin Repair & Synthetic Neural Insulation
 
-[![DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25868023.svg)](https://doi.org/10.5281/zenodo.25868023)
+[![Software DOI (v2.2.0)](https://zenodo.org/badge/DOI/10.5281/zenodo.25884722.svg)](https://doi.org/10.5281/zenodo.25884722)
+[![Preprint DOI](https://zenodo.org/badge/DOI/10.5281/zenodo.25885478.svg)](https://doi.org/10.5281/zenodo.25885478)
 **Authors:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118)  
 **Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)
 
@@ -100,6 +101,10 @@ Comparing `TxGemma-2B-Predict` (`CNS_Index = 100·(0.40·BBB + 0.15·(1 - Pgp) +
 ## Study Concept and Use of AI Tools
 
 The study concept and founding ideas, namely a synthetic "myelin tape", a degradation-resistant artificial myelin, and nanoparticle-based approaches, were conceived by the authors (**A.H.** and **S.K.**). Large language models (**ChatGPT, Claude and Gemini**) were subsequently used to develop these ideas into candidate designs, to search and summarise the literature, to write and debug analysis code, and to critique the results. The authors selected the designs to pursue, reviewed all outputs, and take full responsibility for the content. AI tools are not authors.
+
+## Methods Preprint
+
+A concise 4-page cautionary methods preprint documenting the `Exp 2f`–`2g` prompt-keyword ablations, decoy sensitivity, and `GSE118257` cell-type audit is available on Zenodo (**DOI: [`10.5281/zenodo.25885478`](https://doi.org/10.5281/zenodo.25885478)**) and in this repository: [`preprint/methods_preprint_cellgemma_audit.pdf`](preprint/methods_preprint_cellgemma_audit.pdf) · [Markdown source](preprint/methods_preprint_cellgemma_audit.md).
 
 ## Citation
 

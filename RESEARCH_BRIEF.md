@@ -2,7 +2,7 @@
 
 **Date:** January 2, 2027  
 **Authors:** Dr. Abdelkarim Hamdani, MD (Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118) | Dr. Sirine Khiari, MD (Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)  
-**DOI:** https://doi.org/10.5281/zenodo.25868023  
+**Software DOI (`v2.2.0`):** https://doi.org/10.5281/zenodo.25884722 · **Methods Preprint DOI:** https://doi.org/10.5281/zenodo.25885478  
 **Disclaimer:** Exploratory *in silico* simulations and hypotheses for wet-lab prioritization only — **not** clinical evidence, medical advice, or validated therapies. See [`LIMITATIONS.md`](LIMITATIONS.md).
 
 ---
