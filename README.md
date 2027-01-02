@@ -5,7 +5,7 @@
 **Authors:** Dr. Abdelkarim Hamdani, MD (General Practitioner, Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118)  
 **Co-author:** Dr. Sirine Khiari, MD (General Practitioner, Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)
 
-> Finalized, reproducible computational study (`v2.2.0`) combining **validated biophysics (implicit Hines double-cable theory + textbook benchmarks + independent NEURON cross-check)**, **single-cell transcriptomics ([`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) on human MS snRNA-seq `GSE118257`)**, and **CNS chemistry/ADMET ([`google/txgemma-2b-predict`](https://huggingface.co/google/txgemma-2b-predict) + non-LLM BOILED-Egg cross-check)** for demyelinating diseases including **Multiple Sclerosis (MS)** and **Guillain-Barré Syndrome (GBS)**.
+> Finalized, reproducible computational study (`v2.2.0`) combining **biophysics (implicit Hines double-cable theory + textbook benchmarks + healthy-axon NEURON scaling check)**, **single-cell transcriptomics ([`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) on human MS snRNA-seq `GSE118257`)**, and **CNS chemistry/ADMET ([`google/txgemma-2b-predict`](https://huggingface.co/google/txgemma-2b-predict) + non-LLM BOILED-Egg cross-check)** for demyelinating diseases including **Multiple Sclerosis (MS)** and **Guillain-Barré Syndrome (GBS)**.
 
 > **Disclaimer:** All results are **exploratory *in silico* simulations and hypotheses**, not clinical evidence, medical advice, or validated therapies. See [`LIMITATIONS.md`](LIMITATIONS.md) for the complete methodological audit.
 
@@ -15,9 +15,9 @@
 
 | Component | Status | Bottom Line |
 | :--- | :--- | :--- |
-| **Collar + `4-AP` cable simulations (`Exp 1–1f`)** | **Supported & externally validated (as 1D model)** | Complementary; neither dominates at `≥ 50%` healthy CV (`+15.5 pp` over `4-AP` alone). **Validated (`Exp 1e`):** Hursh slope `4.41 m/s/µm` (`R² = 0.9996`), Rushton optimal `g = 0.70`, block at `≥ 1` bare internode. **Hill `4-AP` model:** systemic CSF `~0.25 µM` gives `~0.12%` block (`0.0 pp` gain), while `85%` block needs `~1.13 mM` local. **NEURON cross-check (`Exp 1f`):** matched PNS/CNS ratio within **`1.9%`** (`1.699×` vs `1.732×`); absolute CV higher in NEURON (`+66–70%`) due to `q10` scaling (`3^((37−6.3)/10) ≈ 29.2` vs fixed `3.0`). |
+| **Collar + `4-AP` cable simulations (`Exp 1–1f`)** | **Supported (as 1D model simulations)** | Complementary; neither dominates at `≥ 50%` healthy CV (`+15.5 pp` over `4-AP` alone). **Benchmarks (`Exp 1e`):** Hursh slope `4.41 m/s/µm` (*slightly below* `4.5–6.0`, `R² = 0.9996`), Rushton optimal `g = 0.70`, block at `≥ 1` bare internode *(no Na⁺ redistribution)*. **Hill `4-AP` caveat:** oral CSF `~0.25 µM` gives `0.12%` block (yet helps clinically — suggesting underestimated sensitivity or another mechanism), while `85%` block needs `~1.13 mM` local (*likely toxic/pro-convulsant*). **NEURON (`Exp 1f`):** reproduces diameter scaling but runs `~66–70%` faster (different `q10` handling); lesion/collar/`4-AP` not yet cross-checked in NEURON. |
 | **ADMET / BBB screen (`Exp 3, 3b, 3c`, 19 unique compounds)** | **Cross-checked (moderate agreement)** | `TxGemma-2B-Predict` vs deterministic **BOILED-Egg** agreed on **`12/19 (63.2%)`** BBB calls (`Spearman ρ = 0.384`, `p = 0.105`). **Both methods agree** that **`Edaravone`**, **`Dalfampridine (4-AP)`**, and **`Liproxstatin-1`** are BBB+; polar/ionizable outliers disagreed. |
-| **`CellGemma-E4B` microglia screen (`Exp 2–2g`)** | **Closed — negative methodological result** | Even after removing `Immune_cells` and `Macrophages` (`Exp 2g`, pure `Microglia_Macrophages` only; `4` MS / `2` CTR baselines), **no support for drug-specific signal (n = 4 donors, low power)**. Both pre-specified stop-rule criteria failed (`Combo − Glucose decoy = +0.361 ± 0.658`, CI includes `0`; `names-only` retained `14.5%` vs `92.4%` blinded), and the screen failed its own negative control (`IFNG` `+0.338` > `Vehicle` `+0.137`). |
+| **`CellGemma-E4B` microglia screen (`Exp 2–2g`)** | **Closed — negative methodological result** | Even after removing `Immune_cells` and `Macrophages` (`Exp 2g`, pure `Microglia_Macrophages` only; `4` MS / `2` CTR baselines), **no support for drug-specific signal (n = 4 donors, low power)**. Both pre-specified stop-rule criteria failed (`Combo − Glucose decoy = +0.361 ± 0.658`, CI includes `0`; `names-only` retained `14.5%` vs `92.4%` blinded), and `IFNG` did not fall below `Vehicle` (`+0.338` vs `+0.137`, within CI). |
 
 ---
 
@@ -34,15 +34,15 @@ Within the sampled parameter box (`thickness d ∈ [20, 800] nm`, `initial seal_
 ### Independent Physics Validation (`Exp 1e` & `Exp 1f`)
 
 - **Textbook benchmarks (`Exp 1e`, local CPU → [`results/exp1e_validation.json`](results/exp1e_validation.json)):**
-  - **Hursh (1939) scaling** (`g = 0.7`, `L_int = 100·d`, `D ∈ [2, 12] µm`): slope **`4.408 m/s/µm`**, **`R² = 0.9996`** *(reference: `4.5–6.0 m/s/µm`)*.
+  - **Hursh (1939) scaling** (`g = 0.7`, `L_int = 100·d`, `D ∈ [2, 12] µm`): slope **`4.408 m/s/µm`**, **`R² = 0.9996`** *(slightly below the `4.5–6.0 m/s/µm` reference range)*.
   - **Rushton (1951) optimal `g`-ratio** (fixed `D = 8.0 µm`): peak at **`g = 0.70`** (`31.657 m/s`; *reference: `0.60–0.70`*).
-  - **Lesion-length block threshold** (CNS 4 µm): `0` bare internodes propagates (`22.621 m/s`); **`≥ 1` bare internode blocks (`0.0 m/s`)**.
+  - **Lesion-length block threshold** (CNS 4 µm): `0` bare internodes propagates (`22.621 m/s`); **`≥ 1` bare internode blocks (`0.0 m/s`)** *(qualitative; depends on having no Na⁺ channel redistribution)*.
 - **Hill-equation local `[4-AP]` model (`Exp 1e`, `IC50 = 200 µM`, `n_Hill = 1.0`):**
-  - Systemic oral dalfampridine CSF (`~0.25 µM`) gives only **`0.12%` block** and **`0.0 pp` gain** over `0 µM` across all collar strengths (`21.8% / 26.4% / 30.9% / 40.0%`).
-  - Achieving `50%` block requires `200 µM` (`28.2% / 33.6% / 42.7% / 53.6%`); achieving the `Exp 1b` `85%` block requires **`~1.13 mM`** (`~4,500×` systemic CSF), underscoring why high-block scenarios require localized delivery.
-- **Independent NEURON cross-check (`Exp 1f`, Kaggle CPU → [`results/exp1f_neuron_crosscheck.json`](results/exp1f_neuron_crosscheck.json)):**
-  - User `proto.py` sweep (`gnabar_hh = 0.12 * gna_scale`, `n_lam ∈ {30, 60, 100}`, `gna_scale ∈ {0.5, 1.0, 2.0}`): all `18/18` CNS/PNS runs failed to propagate (`CV = 0.00 m/s`), because standard squid-axon `g_Na` is too low for 1 µm mammalian nodes.
-  - Exp 1-matched NEURON runs (`10×` `g_Na`): **`38.40 m/s`** CNS (vs `22.62 m/s` Hines, **`+69.73%`**) and **`65.21 m/s`** PNS (vs `39.18 m/s` Hines, **`+66.43%`**). This offset is explained directly by temperature scaling: our Hines solver fixes **`q10 = 3.0`**, whereas NEURON's built-in `hh` at `celsius = 37 °C` applies **`q10 = 3^((37 − 6.3)/10) ≈ 29.2`**. The **PNS/CNS velocity ratio** agrees closely (**`1.699×`** NEURON vs **`1.732×`** Hines, within **`1.9%`**).
+  - Systemic oral dalfampridine CSF (`~0.25 µM`) gives only **`0.12%` block** and **`0.0 pp` gain** over `0 µM` across all collar strengths (`21.8% / 26.4% / 30.9% / 40.0%`). Because dalfampridine does help patients clinically at `~0.25 µM`, this simple Hill model either **underestimates real channel sensitivity** or misses **another clinical mechanism**.
+  - Achieving the `Exp 1b` `85%` block requires **`~1.13 mM`** local concentration (`~4,500×` systemic CSF) — a concentration **likely toxic / pro-convulsant**, representing a major feasibility barrier rather than simply a delivery requirement.
+- **Independent NEURON comparison (`Exp 1f`, Kaggle CPU → [`results/exp1f_neuron_crosscheck.json`](results/exp1f_neuron_crosscheck.json)):**
+  - An independent NEURON implementation **reproduces the diameter scaling** but runs **`~66–70%` faster** in absolute terms (**`38.40 vs 22.62 m/s`** CNS; **`65.21 vs 39.18 m/s`** PNS) due to different temperature/kinetics handling (`q10 = 3^((37 − 6.3)/10) ≈ 29.2` in NEURON `hh` vs fixed `q10 = 3.0` in our Hines solver), and required `10×` default squid `g_Na` to propagate. **Lesion, collar, and `4-AP` behavior has not yet been cross-checked in NEURON.**
+  - User `proto.py` sweep (`gnabar_hh = 0.12 * gna_scale`): all `18/18` CNS/PNS runs failed to propagate (`CV = 0.00 m/s`).
 
 ![Exp 1e textbook biophysical benchmarks and Hill-equation 4-AP model](figures/exp1e_validation.png)
 
@@ -51,11 +51,11 @@ Within the sampled parameter box (`thickness d ∈ [20, 800] nm`, `initial seal_
 ## 2. Closed Negative Result (`Exp 2–2g`: Zero-Shot `CellGemma-E4B` on `GSE118257`)
 
 1. **Cell-type audit (`inspect_celltypes.py` → `results/celltype_audit.json`):** `Exp 2e`/`2f` inadvertently included `Immune_cells` (`423` MS / `0` CTR; B/plasma `0.512`, T/NK `0.211`) and `Macrophages` (`367` MS / `1` CTR; macrophage `0.740`, neutrophil-like `0.190`) alongside `Microglia_Macrophages` (`350` MS / `78` CTR; microglia `0.326`).
-2. **Pre-registered clean re-run (`Exp 2g`, committed at `3e9c99d` before running, pure `Microglia_Macrophages` only):**
+2. **Pre-specified clean re-run (`Exp 2g`, time-stamped commit `3e9c99d` before running, pure `Microglia_Macrophages` only):**
    - `Combo` donor mean dropped from `+1.526` (`Exp 2e`) to **`+0.494 ± 0.150`** (`n = 4` MS donor baselines).
    - **Criterion 1 (`Combo − Glucose decoy` 95% `t`-CI excludes `0`):** **FAILED** (`+0.361 ± 0.658`, `3/4` positive).
    - **Criterion 2 (`names-only` retains `≥ 0.50` of `Combo`):** **FAILED** (**`0.145`**, i.e., `14.5%`).
-   - Meanwhile **`Combo (drug names blinded)` retained `0.924` (`92.4%`)**, showing the score comes almost entirely from **prompt mechanism keywords**, not drug-specific knowledge. The screen also **failed its own negative control** (`IFNG` scored `+0.338`, above `Vehicle` `+0.137`), showing the screen is uninformative here, and `ABCG1` remained **`0.0%`** across all 13 arms.
+   - Meanwhile **`Combo (drug names blinded)` retained `0.924` (`92.4%`)**, showing the score comes almost entirely from **prompt mechanism keywords**, not drug-specific knowledge. **`IFNG` did not fall below `Vehicle` (`+0.338` vs `+0.137`, within CI)**, and `ABCG1` remained **`0.0%`** across all 13 arms.
    - **Verdict:** **`FAIL_CLOSE_TRANSCRIPTOMIC_CHAPTER`** — *no support for drug-specific signal (n = 4 donors, low power; baseline built from only 2 control donors — not proof of a null).* We report this transparently as a cautionary methodological finding for zero-shot LLM perturbation screening.
 
 ![Exp 2g clean Microglia_Macrophages text ablation](figures/exp2g_clean_microglia.png)
