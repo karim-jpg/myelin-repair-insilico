@@ -1,4 +1,4 @@
-# Next-Generation Myelin Repair & Synthetic Neural Insulation — Final In Silico Brief (v2.2.0)
+# Next-Generation Myelin Repair & Synthetic Neural Insulation — Final In Silico Brief (v2.3.0)
 
 **Date:** January 2, 2027  
 **Authors:** Dr. Abdelkarim Hamdani, MD (Morocco) · [ORCID](https://orcid.org/0009-0007-5552-4118) | Dr. Sirine Khiari, MD (Tunisia) · [ORCID](https://orcid.org/0009-0008-0502-3021)  
@@ -9,8 +9,8 @@
 
 ## Final Scorecard
 
-1. **Supported (as 1D cable-model simulations) — Complementary `NodeLock` collar + local `4-AP` (`Exp 1–1f`):**  
-   At **`≥ 50%` of healthy velocity** (`d ∈ [20, 800] nm`, `initial seal ∈ [0.0, 1.0]`, `εr = 2.5`), neither dominates alone (`4-AP` alone beat collar alone: `34.5%` vs `30.9%` CNS; `33.6%` vs `20.9%` PNS). Combining `collar_boost = 0.35` + localized `85%` `4-AP` reached **`50.0%` CNS** and **`49.1%` PNS/GBS** (`+15.5 pp` over `4-AP`; `Exp 1d` indicates `collar_boost ≥ ~0.35` is needed). **Benchmarks (`Exp 1e`):** Hursh slope **`4.408 m/s/µm`** (*slightly below* `4.5–6.0`, `R² = 0.9996`), Rushton optimal **`g = 0.70`**, and qualitative block at `≥ 1` bare internode (*no Na⁺ redistribution*). **Hill `4-AP` caveat (`IC50 = 200 µM`, `n = 1`):** oral CSF (`~0.25 µM`) gives `0.12%` block (yet helps clinically, so real sensitivity may be higher or another mechanism applies); `85%` block requires **`~1.13 mM`** local (*likely toxic / pro-convulsant*). **NEURON (`Exp 1f`):** reproduces diameter scaling but runs `~66–70%` faster (different `q10` handling); **lesion, collar, and `4-AP` behavior has not yet been cross-checked in NEURON.**
+1. **Supported by two independent simulators — Complementary `NodeLock` collar + local `4-AP` (`Exp 1–1g`):**  
+   At **`≥ 50%` of healthy velocity** (`d ∈ [20, 800] nm`, `initial seal ∈ [0.0, 1.0]`, `εr = 2.5`), neither dominates alone (`4-AP` alone beat collar alone). In our Hines model (`Exp 1b–1d`), combining `collar_boost = 0.35` + localized `85%` `4-AP` reached **`50.0%` CNS** and **`49.1%` PNS/GBS** (`+15.5 pp` over `4-AP`; `collar_boost ≥ ~0.35` needed). **Independent NEURON 9.0.2 lesion cross-check (`Exp 1g`, `celsius = 16.3` matching `q10 = 3.0`, zero fitting):** **R1** healthy CV within `±12%` (`25.05 vs 22.62` CNS; `34.59 vs 39.18` PNS); **R2** block-map agreement **`76.6%` CNS / `81.6%` PNS** (Spearman ρ **`0.993` / `0.989`**); **R3** complementarity **SUPPORTED** (`7/9` CNS: `+32.7 pp`, `6/6` PNS: `+19.1 pp`); **R4** `4-AP` ≥ collar. *Key caveats:* internodal `gK` density (`0.005–0.05 S/cm²`) strongly governs how much `4-AP` matters; lesion length was baseline-matched (`3` CNS / `8` PNS); Hursh slope `4.41 m/s/µm` is slightly below `4.5–6.0`; and Hill `4-AP` (`IC50 = 200 µM`, `n = 1`) puts `85%` block at `~1.13 mM` local (*likely toxic/pro-convulsant*).
 
 2. **Closed negative methodological result — Zero-shot `CellGemma-E4B` on `GSE118257` (`Exp 2–2g`):**  
    After auditing cell-type contamination (`Immune_cells` and `Macrophages` inside `Exp 2e/2f`), the **pre-specified clean re-run on pure `Microglia_Macrophages` only (`Exp 2g`, time-stamped commit `3e9c99d` before running)** dropped `Combo` from `+1.526` → **`+0.494 ± 0.150`** and **failed both pre-specified stop-rule criteria**:

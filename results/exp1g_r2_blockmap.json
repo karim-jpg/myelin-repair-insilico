@@ -1,0 +1,30 @@
+{
+  "CNS": {
+    "reference_file": "exp1b_summary.json",
+    "block_map_agreement": 0.766,
+    "r2_pass_ge_075": true,
+    "n_cells_total": 440,
+    "per_strategy_agreement": {
+      "baseline": 0.682,
+      "4AP_alone": 0.909,
+      "collar_alone": 0.564,
+      "combined": 0.909
+    },
+    "spearman_relative_cv_where_both_propagate": 0.993,
+    "n_cells_both_propagate": 231
+  },
+  "PNS": {
+    "reference_file": "exp1c_summary.json",
+    "block_map_agreement": 0.816,
+    "r2_pass_ge_075": true,
+    "n_cells_total": 440,
+    "per_strategy_agreement": {
+      "baseline": 0.855,
+      "4AP_alone": 0.818,
+      "collar_alone": 0.8,
+      "combined": 0.791
+    },
+    "spearman_relative_cv_where_both_propagate": 0.989,
+    "n_cells_both_propagate": 217
+  }
+}

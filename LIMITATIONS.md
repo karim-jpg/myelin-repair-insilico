@@ -1,4 +1,4 @@
-# Limitations, Methodological Caveats, and Audit Notes (v2.2.0)
+# Limitations, Methodological Caveats, and Audit Notes (v2.3.0)
 
 This document transparently lists the methodological, biological, and translational limitations of the *in silico* experiments in this repository, addressing an LLM-assisted internal critique.
 
@@ -28,7 +28,7 @@ This document transparently lists the methodological, biological, and translatio
 
 ---
 
-## 2. Biophysics Cable-Theory Model (`Exp 1, 1b, 1c, 1d, 1e, 1f`)
+## 2. Biophysics Cable-Theory Model (`Exp 1–1g`)
 
 - **Parameter-box dependence:**  
   Grid percentages measure the fraction of sampled points inside `thickness d ∈ [20, 40, 70, 100, 150, 200, 300, 400, 600, 800] nm`, `initial seal_factor ∈ [0.0, 0.1, …, 1.0]`, `εr = 2.5`. We lead with the **strict threshold `CV ≥ 50%` of healthy velocity** (`22.62 m/s` CNS; `39.18 m/s` PNS/GBS) and report `CV > 0` (any propagated spike `V_peak ≥ 0 mV` at post-lesion node 13) as secondary.
@@ -38,8 +38,8 @@ This document transparently lists the methodological, biological, and translatio
   `eff_seal = min(1.0, seal_factor + collar_boost * (1.0 - seal_factor))`. At `initial seal_factor = 0.0` with `collar_boost = 0.35`, **effective seal is `0.35`** (reducing log-interpolated paranodal shunt conductance `G_SEAL_LEAKY = 1.5e-4 mS` → `G_SEAL_HEALTHY = 1.0e-7 mS` by ~`12.9×`). `Exp 1d` (`experiments/01_biophysics/exp1d_sensitivity_sweep.py`, results in `results/exp1d_sensitivity.json`) swept `collar_boost ∈ {0.0, 0.1, 0.2, 0.35, 0.5}` × `kv_block_frac ∈ {0.0, 0.5, 0.7, 0.85}`, showing weak collars (`0.10`) add only `+1.0 pp` (CNS) / `+3.7 pp` (PNS) over `4-AP` alone at `0.85` block, whereas `0.35–0.50` add `+15.5 to +29.1 pp` (CNS) and `+15.5 to +23.7 pp` (PNS) at `≥ 50%` healthy CV.
 - **`4-AP` toxicity & Hill-equation pharmacodynamic caveat (`Exp 1e`):**  
   Systemic `4-aminopyridine` (`dalfampridine`) carries a well-documented **dose-dependent seizure risk**, preventing high systemic plasma levels. Using a simple Hill model (`IC50 = 200 µM`, midpoint of recombinant human `Kv1.1` `170–242 µM` and `Kv1.2` `230–399 µM`, `n_Hill = 1.0`), **systemic oral CSF (`~0.25 µM`) yields only `~0.12%` block (`0.0 pp` gain over `0 µM`)**, yet dalfampridine does benefit patients clinically at that level — so either the model **underestimates real channel sensitivity** or clinical benefit acts via **another mechanism**. Conversely, **`85%` block requires `~1.13 mM`** local concentration (`~4,500×` systemic CSF), which is **likely toxic / pro-convulsant** and represents a real feasibility barrier rather than simply a delivery target.
-- **NEURON comparison (`Exp 1f`):**  
-  An independent NEURON implementation **reproduces the diameter scaling** but runs **`~66–70%` faster** in absolute terms (**`38.40 m/s`** CNS, **`65.21 m/s`** PNS vs Hines `22.62` and `39.18 m/s`) due to different temperature/kinetics handling (`q10 = 3^((37 − 6.3)/10) ≈ 29.2` in NEURON `hh` vs fixed `q10 = 3.0`), resting potential framing (`vs = v + 7.0` vs NEURON defaults), and segmentation (`N_INT_SEG = 2` vs `nseg ≈ 21`), and required `10×` squid `g_Na` to propagate. **Lesion, collar, and `4-AP` behavior has not yet been cross-checked in NEURON.** Separately, all 18 runs of the exploratory `proto.py` sweep (`gnabar_hh = 0.12 * gna_scale`) failed to propagate (`CV = 0.00 m/s`).
+- **Independent NEURON 9.0.2 lesion cross-check (`Exp 1g`, `results/exp1g_neuron_lesion_crosscheck.json`, `results/exp1g_r2_blockmap.json`):**  
+  Matching temperature scaling (`celsius = 16.3` in NEURON gives `q10 = 3.0`) removed the `Exp 1f` speed offset without fitting: **R1** healthy CV within `±12%` (`25.05 vs 22.62` CNS; `34.59 vs 39.18` PNS); **R2** block-map agreement **`76.6%` CNS / `81.6%` PNS** (Spearman ρ **`0.993` / `0.989`** where both propagate); **R3** complementarity **SUPPORTED** (`7/9` CNS, `6/6` PNS); **R4** `4-AP` alone ≥ collar alone. **Key remaining uncertainties:** (a) the size of the `4-AP` effect depends strongly on assumed internodal `gK` density (`0.005–0.05 S/cm²` — at `0.005`, `4-AP` does almost nothing and the collar dominates); (b) lesion length was matched on the baseline only (`3` CNS internodes; `8` PNS internodes at the edge of the scan range); (c) CNS `collar_alone` block-map agreement (`56.4%`) was lower than `4AP_alone` and `combined` (`90.9%` each).
 - **Textbook benchmarks (`Exp 1e`):** Hursh (1939) scaling fit gives slope `4.408 m/s/µm` (`R² = 0.9996`, **slightly below** the `4.5–6.0 m/s/µm` reference range), Rushton (1951) `g`-ratio peaks at `g = 0.70` (ref `0.60–0.70`), and the 4 µm CNS axon blocks at `≥ 1` bare demyelinated internode (*qualitative; depends on having no Na⁺ channel redistribution*).
 - **Omitted biological realism:**  
   This 1D implicit Hines model omits 3D ephaptic coupling, periaxonal `K+` accumulation, axonal metabolic starvation (lactate/MCT1 transport), mechanical wrapping pressure, and active `Kv1` mislocalization beyond `0.85 * (1 - eff_seal) * (1 - kv_block_frac)`.
