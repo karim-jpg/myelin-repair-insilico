@@ -20,9 +20,9 @@ Large language models (LLMs) adapted for single-cell biology offer an appealing 
 
 Zero-shot single-cell foundation and language models are increasingly used to prioritize candidate drugs in hypothesis-generating studies, particularly in small independent teams or resource-limited settings without immediate wet-lab access. In an exploratory study of remyelination and neuroprotection for multiple sclerosis (MS) and Guillain-Barré syndrome (GBS), we paired a 1D implicit Hines double-cable axon simulator (`Exp 1–1f`) with zero-shot transcriptomic perturbation screening using [`google/cellgemma-e4b`](https://huggingface.co/google/cellgemma-e4b) on published human MS white-matter snRNA-seq (`GSE118257`).
 
-Early iterations of the transcriptomic screen (`Exp 2c–2d`) produced eye-catching numbers—most notably a composite score boost for `LXR-623 + Liproxstatin-1` over `LXR-623` alone. Rather than stop at the headline rank order, we subjected the pipeline to an LLM-assisted internal critique and built three escalating controls: (i) donor-level pseudobulk aggregation to eliminate single-nucleus pseudoreplication (`Exp 2e`), (ii) pre-specified text-ablation arms and length-matched decoys (`Exp 2f`), and (iii) an automated cell-type marker audit (`inspect_celltypes.py`) followed by a pre-registered clean re-run (`Exp 2g`).
+Early iterations of the transcriptomic screen (`Exp 2c–2d`) produced eye-catching numbers—most notably a composite score boost for `LXR-623 + Liproxstatin-1` over `LXR-623` alone. Rather than stop at the headline rank order, we subjected the pipeline to an LLM-assisted internal critique and built three escalating controls: (i) donor-level pseudobulk aggregation to eliminate single-nucleus pseudoreplication (`Exp 2e`), (ii) pre-specified text-ablation arms and length-matched decoys (`Exp 2f`), and (iii) an automated cell-type marker audit (`inspect_celltypes.py`) followed by a pre-specified clean re-run (`Exp 2g`).
 
-This note reports the negative methodological outcome transparently. Its goal is **not** to claim that `CellGemma-E4B` lacks biological capability in general, but to demonstrate how plausible-looking zero-shot rankings can arise entirely from **prompt phrasing, comparator mismatch, and cell-type mixing**—and how inexpensive, pre-registered controls catch them before publication.
+This note reports the negative methodological outcome transparently. Its goal is **not** to claim that `CellGemma-E4B` lacks biological capability in general, but to demonstrate how plausible-looking zero-shot rankings can arise entirely from **prompt phrasing, comparator mismatch, and cell-type mixing**—and how inexpensive, pre-specified controls catch them before publication.
 
 ---
 
@@ -38,7 +38,7 @@ $$\text{Composite}_{\text{microglia}} = S_{\text{debris\_clearance}} + 0.4 \cdot
 
 where each panel score `S` sums rank weights `±1 / log2(rank + 2)` across upregulated (`+`) and downregulated (`−`) gene tokens parsed from the model's output (`MAX_NEW_TOKENS = 240`). Every arm was compared against a **500-draw random panel-permutation null** (identical panel sizes, two-sided floor `p = 1/501 ≈ 0.002`).
 
-### 2.3 Control Arms & Pre-Registered Text Ablations
+### 2.3 Control Arms & Pre-Specified Text Ablations
 Thirteen microglia arms were evaluated (`exp2f_text_ablation.py` and `exp2g_clean_microglia.py`):
 - **Short decoys:** `Vehicle (0.1% DMSO)` and `Sucrose (inert decoy)`.
 - **Length-matched unrelated decoy:** `Glucose decoy (length-matched)` — matches the sentence length and combinatorial structure of the `Combo` prompt, but describes an unrelated mechanism (*"glucose transporter modulator ... insulin-sensitizing agent ... promote glucose uptake while preventing hyperglycemic toxicity"*).
@@ -46,7 +46,7 @@ Thirteen microglia arms were evaluated (`exp2f_text_ablation.py` and `exp2g_clea
 - **Test arms:** `LXR-623`, `Edaravone`, `Liproxstatin-1`, and `Combo: LXR-623 + Liproxstatin-1`.
 - **Prompt ablations:** `Combo (drug names blinded)` (mechanism text retained, drug names replaced with `Compound A`/`Compound B`), `Combo (names only)` (drug names and doses only, no mechanism text), plus matching `Edaravone (blinded)` and `Edaravone (names only)` arms.
 
-### 2.4 Cell-Type Audit & Pre-Registered Stop Rule (`Exp 2g`)
+### 2.4 Cell-Type Audit & Pre-Specified Stop Rule (`Exp 2g`)
 `inspect_celltypes.py` audited every annotation label in `GSE118257` across seven canonical marker sets (`microglia`, `macrophage_monocyte`, `T_NK`, `B_plasma`, `neutrophil_like`, `oligodendrocyte_lineage`, `astrocyte_neuron`; up to `200` nuclei per label). Based on the audit findings, `exp2g_clean_microglia.py` was **committed to GitHub (`3e9c99d`) before execution** with two hard, pre-specified stop-rule criteria:
 1. **Criterion 1:** The paired 95% *t*-CI for `Combo − Glucose decoy` must exclude `0` (positive direction).
 2. **Criterion 2:** `Combo (names only)` must retain `≥ 0.50` (`50%`) of the donor-mean `Combo` score.
@@ -76,7 +76,7 @@ Auditing the labels matched by the broad substring rule (`"mic"`, `"mac"`, or `"
 
 Because `Immune_cells` (`423` MS / `0` CTR) and `Macrophages` (`367` MS / `1` CTR) populated almost exclusively the MS group, **~69% of the MS "microglia" nuclei were non-microglial immune cells**, whereas **~99% of control nuclei were `Microglia_Macrophages`**. The MS-versus-control baseline prompt therefore largely encoded **cell-type composition**, explaining why genes such as `NKG7`, `GZMA`, `S100A8`, and `S100A9` dominated predicted outputs in `Exp 2e`/`2f`.
 
-### 3.3 Clean Re-Run Failed Both Pre-Registered Stop-Rule Criteria (`Exp 2g`)
+### 3.3 Clean Re-Run Failed Both Pre-Specified Stop-Rule Criteria (`Exp 2g`)
 Restricting strictly to `Microglia_Macrophages` (`4` MS donors, `2` control donors passing the minimum-cell filter for the baseline) reduced `Combo` from `+1.526` to **`+0.494 ± 0.150`** (`results/exp2g_donor_level.json`, `results/exp2g_stop_rule.json`):
 
 | Arm (`Microglia_Macrophages` only, `n = 4` MS donors) | Role | Donor Mean | 95% *t*-CI (`±`) | Retention vs `Combo` | Panel-Null *p* (2-sided) |
